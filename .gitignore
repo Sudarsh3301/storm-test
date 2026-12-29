@@ -1,0 +1,17 @@
+.env
+__pycache__/
+.blackboard/
+# downloads, model outputs and full case text stay on the PC; only the small result files are published
+data/*
+!data/batten_gaps.md
+!data/batten_gaps_first.md
+!data/batten_plain_prompt.md
+!data/batten_check.json
+!data/replies_test.json
+!data/batten-live_swarm_gaps.md
+!data/batten-live_agent_answers.json
+!data/batten-live_check.json
+!data/batten-live_replies.json
+!data/clean_run_check.json
+# private working notes
+INTENT.md

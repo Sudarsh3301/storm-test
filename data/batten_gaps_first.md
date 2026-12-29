@@ -1,0 +1,11 @@
+# Batten: the 10 gaps, as ranked blind by Claude Sonnet from the top 15% of the Jev scan
+1. He said he physically could not do the USCAN job. "Because he stated he could not be on his feet for prolonged periods of time and he could not give us an accurate, you know, time frame as to how long he felt he might be able to be on his feet." [29-5-msj-exhibit.txt:2912]
+2. The talk about alternatives was never finished. "We had not fully explored alternatives," [37-deposition-meadows.txt:2706]
+3. He had physical limits, falls, and a kiosk where he could sit. "It is my medical opinion that Christopher Batien may continue to work, but please limit his standing and walking for the next three weeks." [29-2-msj-exhibit.txt:435]
+4. USCAN was not aimed at his need, and no chair was planned. "The USCAN cashier position was never intended to accommodate Mr." [29-5-msj-exhibit.txt:3090]
+5. He did not ask for leave, refused it, and was put on it. "The personal leave of absence I turned down because I need to work." [29-1-msj-exhibit.txt:4562]
+6. Nobody spoke with him about alternatives during the leave. "Nothing had been resolved because there had been no further communications with him from the time he was placed on leave." [29-7-msj-exhibit.txt:2240]
+7. He worked with the dog with the manager's permission. "advised Matt that he could bring the animal to work with the understanding that may change based on review from the company." [29-4-msj-exhibit.txt:3100]
+8. No burden from the dog is identified. "Do you know why Food City could not 18 accommodate having a service animal present? 19 A I cannot speak to that." [35-deposition-ellison.txt:1850]
+9. The dog was planned before July 23. "When I was approved, my time off to go get my service dog, my service dog was always coming back with me." [29-1-msj-exhibit.txt:3647]
+10. The EEOC found reasonable cause. "On April 28, 2022, the EEOC issued a Determination in which they found that there was reasonable cause to believe that a violation of the Americans with Disabilities Act had occurred." [1-complaint.txt:207]

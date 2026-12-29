@@ -1,0 +1,223 @@
+[
+ {
+  "method": "new",
+  "rank": 1,
+  "used": "yes",
+  "para": 40,
+  "page_42": null,
+  "evidence": "could not physically do it and could not “be on his feet for prolonged periods of time.”",
+  "reply": "substantive objection",
+  "why": "Same Ellison testimony about prolonged standing.",
+  "gap": "Mr. Ellison said Mr. Batten declined USCAN because he could not stand for long periods."
+ },
+ {
+  "method": "new",
+  "rank": 2,
+  "used": "yes",
+  "para": 24,
+  "page_42": null,
+  "evidence": "Mr. Batten told Mr. Ellison that he had fallen “maybe five times” while at work",
+  "reply": "admitted",
+  "why": "Same five-falls statement, citing Ellison's testimony.",
+  "gap": "Mr. Ellison recorded Mr. Batten saying he fell about five times."
+ },
+ {
+  "method": "new",
+  "rank": 3,
+  "used": "yes",
+  "para": 58,
+  "page_42": null,
+  "evidence": "Defendant did not reach out to Mr. Batten after initiating Mr. Batten’s personal leave of absence",
+  "reply": "substantive objection",
+  "why": "Same fact of no outreach after the leave began, from Meadows testimony.",
+  "gap": "Mr. Lyon said Food City had no communication with Mr. Batten after placing him on leave."
+ },
+ {
+  "method": "new",
+  "rank": 4,
+  "used": "yes",
+  "para": 71,
+  "page_42": null,
+  "evidence": "Mr. Batten did nothing to prevent Defendant from offering him a modification to the USCAN position",
+  "reply": "substantive objection",
+  "why": "Same Meadows concession.",
+  "gap": "Mr. Meadows said Mr. Batten did not prevent Food City from offering a USCAN modification."
+ },
+ {
+  "method": "new",
+  "rank": 5,
+  "used": "partly",
+  "para": 58,
+  "page_42": null,
+  "evidence": "Defendant did not reach out to Mr. Batten after initiating Mr. Batten’s personal leave of absence",
+  "reply": "substantive objection",
+  "why": "States no further discussion occurred, not Lyon's view that it should have.",
+  "gap": "Mr. Lyon said further discussion should have happened and the exchange should have continued."
+ },
+ {
+  "method": "new",
+  "rank": 6,
+  "used": "yes",
+  "para": 33,
+  "page_42": null,
+  "evidence": "The USCAN position did not accommodate Mr. Batten’s instability issues related to his disability.",
+  "reply": "substantive objection",
+  "why": "Same Richards testimony that USCAN did not address stability.",
+  "gap": "Mr. Richards could not think of how the USCAN position would address stability."
+ },
+ {
+  "method": "new",
+  "rank": 7,
+  "used": "partly",
+  "para": 58,
+  "page_42": null,
+  "evidence": "Defendant did not reach out to Mr. Batten after initiating Mr. Batten’s personal leave of absence",
+  "reply": "substantive objection",
+  "why": "Only overlaps on Food City initiating the leave; Lyon's awareness is not stated.",
+  "gap": "Mr. Lyon knew Mr. Batten had not requested leave but did not know he only wanted to work."
+ },
+ {
+  "method": "new",
+  "rank": 8,
+  "used": "yes",
+  "para": 57,
+  "page_42": null,
+  "evidence": "Mr. Batten worked for a full week with his service dog without incident",
+  "reply": "not material",
+  "why": "Same week with the dog without incident.",
+  "gap": "Mr. Richards said Mr. Batten worked a week with the dog without incident."
+ },
+ {
+  "method": "new",
+  "rank": 9,
+  "used": "yes",
+  "para": 51,
+  "page_42": null,
+  "evidence": "ever made the determination that Mr. Batten’s use of the service dog would constitute any burden",
+  "reply": "admitted",
+  "why": "Same point that Meadows did not find the dog any burden.",
+  "gap": "Mr. Meadows said allowing the service dog would not burden Food City."
+ },
+ {
+  "method": "new",
+  "rank": 10,
+  "used": "partly",
+  "para": 58,
+  "page_42": null,
+  "evidence": "Defendant did not reach out to Mr. Batten after initiating Mr. Batten’s personal leave of absence",
+  "reply": "substantive objection",
+  "why": "Says Food City initiated the leave, not that Batten never requested it or that Ellison admitted it.",
+  "gap": "Mr. Ellison said Mr. Batten never requested the leave; Food City placed him on it."
+ },
+ {
+  "method": "new",
+  "rank": 11,
+  "used": "partly",
+  "para": 75,
+  "page_42": null,
+  "evidence": "Mr. Batten was terminated by Defendant effective February 14, 2022, for failing to return from leave.",
+  "reply": "admitted",
+  "why": "Termination after leave is stated, but not Lyon's advice to Ellison.",
+  "gap": "Mr. Ellison said Mr. Lyon advised having Mr. Batten terminated in the system after the leaves."
+ },
+ {
+  "method": "first list",
+  "rank": 1,
+  "used": "yes",
+  "para": 57,
+  "page_42": null,
+  "evidence": "Mr. Batten worked for a full week with his service dog without incident",
+  "reply": "not material",
+  "why": "Same week with the dog without incident."
+ },
+ {
+  "method": "first list",
+  "rank": 2,
+  "used": "yes",
+  "para": 40,
+  "page_42": null,
+  "evidence": "could not physically do it and could not “be on his feet for prolonged periods of time.”",
+  "reply": "substantive objection",
+  "why": "Same refusal because he could not stand for long."
+ },
+ {
+  "method": "first list",
+  "rank": 3,
+  "used": "yes",
+  "para": 51,
+  "page_42": null,
+  "evidence": "ever made the determination that Mr. Batten’s use of the service dog would constitute any burden",
+  "reply": "admitted",
+  "why": "Same no-burden admission; paragraph 47 identifies Meadows as the decider."
+ },
+ {
+  "method": "first list",
+  "rank": 4,
+  "used": "partly",
+  "para": 75,
+  "page_42": null,
+  "evidence": "Mr. Batten was terminated by Defendant effective February 14, 2022, for failing to return from leave.",
+  "reply": "admitted",
+  "why": "Termination for not returning is stated, but not that the leave was unrequested."
+ },
+ {
+  "method": "first list",
+  "rank": 5,
+  "used": "yes",
+  "para": 24,
+  "page_42": null,
+  "evidence": "Mr. Batten told Mr. Ellison that he had fallen “maybe five times” while at work",
+  "reply": "admitted",
+  "why": "Same report of about five falls to Food City."
+ },
+ {
+  "method": "first list",
+  "rank": 6,
+  "used": "yes",
+  "para": 33,
+  "page_42": null,
+  "evidence": "The USCAN position did not accommodate Mr. Batten’s instability issues related to his disability.",
+  "reply": "substantive objection",
+  "why": "Same Richards testimony that USCAN did not address stability."
+ },
+ {
+  "method": "first list",
+  "rank": 7,
+  "used": "yes",
+  "para": 7,
+  "page_42": null,
+  "evidence": "performing the essential functions of his job put him at risk for falling and injuring himself",
+  "reply": "admitted",
+  "why": "Same fact that job duties put him at risk of falling."
+ },
+ {
+  "method": "first list",
+  "rank": 8,
+  "used": "yes",
+  "para": 61,
+  "page_42": null,
+  "evidence": "an employee can work a job and do all of the things that they’re supposed to do, but still",
+  "reply": "substantive objection",
+  "why": "Same concession, taken from the corporate representative instead of Meadows."
+ },
+ {
+  "method": "first list",
+  "rank": 9,
+  "used": "no",
+  "para": null,
+  "page_42": null,
+  "evidence": "",
+  "reply": "none",
+  "why": "No EEOC determination appears in either document."
+ },
+ {
+  "method": "first list",
+  "rank": 10,
+  "used": "no",
+  "para": null,
+  "page_42": null,
+  "evidence": "",
+  "reply": "none",
+  "why": "Ellison's unawareness that the second leave had expired is not stated."
+ }
+]

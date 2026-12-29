@@ -1,0 +1,136 @@
+{
+ "title": "Batten v. K-VA-T Food Stores (Food City)",
+ "court": "N.D. Ga., No. 4:22-cv-00179",
+ "side": "Food City, the employer",
+ "ask": "Food City asks the court to end the case without a trial.",
+ "brief": [
+  "31-0-food-city-brief-in-support.txt",
+  "30-0-food-city-statement-of-material-facts.txt"
+ ],
+ "claims": [
+  {
+   "name": "Food City did not fail to accommodate him",
+   "need": "any",
+   "pillars": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Food City did not retaliate",
+   "need": "all",
+   "pillars": [
+    "D"
+   ]
+  }
+ ],
+ "short": "Food City",
+ "ground": "The record: 21 files, 2,364 passages. Jev checked every one for $0.09.",
+ "sources": {
+  "29-1-msj-exhibit.txt": "Batten deposition",
+  "29-2-msj-exhibit.txt": "Medical notes",
+  "29-4-msj-exhibit.txt": "Manager's note",
+  "29-5-msj-exhibit.txt": "Ellison deposition",
+  "29-7-msj-exhibit.txt": "Lyon deposition",
+  "35-deposition-ellison.txt": "Ellison deposition",
+  "37-deposition-meadows.txt": "Meadows deposition",
+  "1-complaint.txt": "Complaint",
+  "33-deposition-batten.txt": "Batten deposition",
+  "34-deposition-richards.txt": "Richards deposition",
+  "36-deposition-lyon.txt": "Lyon deposition"
+ },
+ "not_proof": [
+  "1-complaint.txt"
+ ],
+ "gaps": "data/batten-live_swarm_gaps.md",
+ "filed_reply": {
+  "file": "50-0-food-city-response-to-additional-facts.txt",
+  "para": {
+   "1": 40,
+   "2": 24,
+   "3": 58,
+   "4": 71,
+   "5": 58,
+   "6": 33,
+   "7": 58,
+   "8": 57,
+   "9": 51,
+   "10": 58,
+   "11": 75
+  }
+ },
+ "reveal": {
+  "court": "<h3>How the case ended</h3><p>Food City won. On accommodation, the judge relied on 1 pillar: the employee would accept only the dog, so he caused the breakdown. The judge did not decide pillar A. On retaliation, the judge accepted that he was dismissed because he did not return from leave.</p><p>Storm Test does not predict the winner. It shows what the other side will attack, before you file.</p><p class=\"src\">Used facts: checked blind by a separate AI model against the opposition (Doc. 42) and the additional facts (Doc. 44). Result: Doc. 57, pages 10 to 13 and 19 to 21.</p>",
+  "relied": [
+   "B",
+   "D"
+  ],
+  "gaps": {
+   "1": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶40 of its facts. Food City objected."
+   },
+   "2": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶24 of its facts. Food City then admitted it."
+   },
+   "3": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶58 of its facts. Food City objected."
+   },
+   "4": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶71 of its facts. Food City objected."
+   },
+   "5": {
+    "label": "The other side used part of it",
+    "g": "mentioned",
+    "html": "The other side used part of it, in ¶58 of its facts. "
+   },
+   "6": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶33 of its facts. Food City objected."
+   },
+   "7": {
+    "label": "The other side used part of it",
+    "g": "mentioned",
+    "html": "The other side used part of it, in ¶58 of its facts. "
+   },
+   "8": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶57 of its facts. Food City said that it was not material."
+   },
+   "9": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶51 of its facts. Food City then admitted it."
+   },
+   "10": {
+    "label": "The other side used part of it",
+    "g": "mentioned",
+    "html": "The other side used part of it, in ¶58 of its facts. "
+   },
+   "11": {
+    "label": "The other side used part of it",
+    "g": "mentioned",
+    "html": "The other side used part of it, in ¶75 of its facts. "
+   }
+  },
+  "say": "The other side used 7 of these 11 facts, and part of 4 more. Food City admitted 2 of the 7."
+ },
+ "test_replies": "data/batten-live_replies.json",
+ "filed_text": [
+  {
+   "gap": 2,
+   "label": "From Food City's reply brief (Doc. 51, page 3)",
+   "text": "Plaintiff herein never reported any falls or performance issues to Food City during the two years he performed his job without incident. It was only when he obtained his service dog that he claimed to have difficulties performing his job."
+  }
+ ]
+}

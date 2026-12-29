@@ -1,0 +1,2541 @@
+{
+ "title": "Batten v. K-VA-T Food Stores (Food City)",
+ "court": "N.D. Ga., No. 4:22-cv-00179",
+ "side": "Food City, the employer",
+ "ask": "Food City asks the court to end the case without a trial.",
+ "brief": [
+  "31-0-food-city-brief-in-support.txt",
+  "30-0-food-city-statement-of-material-facts.txt"
+ ],
+ "gaps": "data/batten_gaps.md",
+ "claims": [
+  {
+   "name": "Food City did not fail to accommodate him",
+   "need": "any",
+   "pillars": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "name": "Food City did not retaliate",
+   "need": "all",
+   "pillars": [
+    "D"
+   ]
+  }
+ ],
+ "short": "Food City",
+ "ground": "The record: 21 files, 2,364 passages. Jev checked every one for $0.09.",
+ "filed_reply": {
+  "file": "50-0-food-city-response-to-additional-facts.txt",
+  "para": {
+   "1": 57,
+   "2": 41,
+   "3": 51,
+   "4": 75,
+   "5": 24,
+   "6": 33,
+   "7": 7,
+   "8": 61
+  }
+ },
+ "reveal": {
+  "say": "The other side used 7 of these 10 facts, and part of 1 more. Food City had to admit 4 of the 7.",
+  "court": "<h3>How the case ended</h3><p>Food City won. On accommodation, the judge relied on 1 pillar: the employee would accept only the dog, so he caused the breakdown. The judge did not decide pillar A. On retaliation, the judge accepted that he was dismissed because he did not return from leave.</p><p>Storm Test does not predict the winner. It shows what the other side will attack, before you file.</p><p class=\"src\">Used facts: checked blind by a separate AI model against the opposition (Doc. 42) and the additional facts (Doc. 44). Result: Doc. 57, pages 10 to 13 and 19 to 21.</p>",
+  "gaps": {
+   "1": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶57 of its facts. Food City said that it was not material."
+   },
+   "2": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶41 of its facts. Food City then admitted it."
+   },
+   "3": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶51 of its facts. Food City then admitted it."
+   },
+   "4": {
+    "label": "The other side used part of it",
+    "g": "mentioned",
+    "html": "The other side used part of it, in ¶75 of its facts. Food City then admitted it."
+   },
+   "5": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶24 of its facts. Food City then admitted it."
+   },
+   "6": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶33 of its facts. Food City objected."
+   },
+   "7": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶7 of its facts. Food City then admitted it."
+   },
+   "8": {
+    "label": "The other side used it",
+    "g": "open",
+    "html": "The other side used it, in ¶61 of its facts. Food City objected."
+   },
+   "9": {
+    "label": "The other side did not use it",
+    "g": "none",
+    "html": "The other side did not use this fact in these papers."
+   },
+   "10": {
+    "label": "The other side did not use it",
+    "g": "none",
+    "html": "The other side did not use this fact in these papers."
+   }
+  },
+  "relied": [
+   "B",
+   "D"
+  ]
+ },
+ "sources": {
+  "29-1-msj-exhibit.txt": "Batten deposition",
+  "29-2-msj-exhibit.txt": "Medical notes",
+  "29-4-msj-exhibit.txt": "Manager's note",
+  "29-5-msj-exhibit.txt": "Ellison deposition",
+  "29-7-msj-exhibit.txt": "Lyon deposition",
+  "35-deposition-ellison.txt": "Ellison deposition",
+  "37-deposition-meadows.txt": "Meadows deposition",
+  "1-complaint.txt": "Complaint",
+  "33-deposition-batten.txt": "Batten deposition",
+  "34-deposition-richards.txt": "Richards deposition",
+  "36-deposition-lyon.txt": "Lyon deposition"
+ },
+ "not_proof": [
+  "1-complaint.txt"
+ ],
+ "pillars": [
+  {
+   "id": "A",
+   "text": "Plaintiff did not require an accommodation"
+  },
+  {
+   "id": "B",
+   "text": "Food City did not fail to engage in the interactive process"
+  },
+  {
+   "id": "C",
+   "text": "Plaintiff was not entitled to the accommodation of his choice"
+  },
+  {
+   "id": "D",
+   "text": "There is no evidence of retaliation"
+  }
+ ],
+ "attacks": [
+  {
+   "id": 1,
+   "gap": "Batten already worked a week with the dog, without incident.",
+   "quote": "Mr. Batten had already worked for a week with the service animal without incident; is that right? A Yes.",
+   "file": "34-deposition-richards.txt",
+   "line": 3343,
+   "page": "54",
+   "near": "formally denied; is that right? A Tf that's in the statement, then yes. Q And that was after he had -- Mr. Batten had already worked for a week with the service animal without incident; is that right? A Yes. Q Do you have any idea when the decision to deny the request for a service animal was made? A I do not. Okay. So this was -- was this the",
+   "exact": true,
+   "pillar": "A",
+   "pillar_p": {
+    "A": 0.48,
+    "B": 0.13,
+    "C": 0.37,
+    "D": 0.02
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.05,
+     "none": 0.55,
+     "weakens": 0.4
+    },
+    "B": {
+     "defeats": 0.04,
+     "none": 0.4,
+     "weakens": 0.56
+    },
+    "C": {
+     "defeats": 0.03,
+     "none": 0.21,
+     "weakens": 0.76
+    },
+    "D": {
+     "defeats": 0.03,
+     "none": 0.38,
+     "weakens": 0.59
+    }
+   },
+   "at": [
+    "C"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.95,
+    "mentioned": 0.01,
+    "answered": 0.04
+   },
+   "state": "open"
+  },
+  {
+   "id": 2,
+   "gap": "Batten rejected USCAN because he physically could not stand for long.",
+   "quote": "He immediately stated that he could not do that because he could not stand for prolonged periods of time.",
+   "file": "35-deposition-ellison.txt",
+   "line": 1462,
+   "page": "45",
+   "near": "Q Okay. It's fair to say that's a job that has that associate on their feet? A Yes, sir. Q Okay. Do you remember what Mr. Batten said when you floated the idea of him working the USCAN position? A He immediately stated that he could not do that because he could not stand for prolonged periods of time. When trying to ask him as to, you know, gauge how long he might be able to sit or stand, he could not give me any definite time frame to even try to, you know, accommodate that matter. He just immediately shot it down and said, no, I can't do that. Q Okay. Well, did you advise",
+   "exact": true,
+   "pillar": "A",
+   "pillar_p": {
+    "A": 0.42,
+    "B": 0.24,
+    "C": 0.34,
+    "D": 0.0
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.69,
+     "none": 0.03,
+     "weakens": 0.28
+    },
+    "B": {
+     "defeats": 0.3,
+     "none": 0.1,
+     "weakens": 0.6
+    },
+    "C": {
+     "defeats": 0.31,
+     "none": 0.12,
+     "weakens": 0.57
+    },
+    "D": {
+     "defeats": 0.11,
+     "none": 0.28,
+     "weakens": 0.61
+    }
+   },
+   "at": [
+    "A",
+    "C"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.8,
+    "mentioned": 0.08,
+    "answered": 0.12
+   },
+   "state": "open"
+  },
+  {
+   "id": 3,
+   "gap": "The HR vice president who decided admits the dog posed no burden.",
+   "quote": "Did you think it would constitute any type of burden on Food City? A No, sir.",
+   "file": "37-deposition-meadows.txt",
+   "line": 2649,
+   "page": "45",
+   "near": "of the service dog would not meet his need? A I did not make any assessment of that, Q Did you or anyone else at Food City ever make the determination that Mr. Batten's use of the service dog would constitute an undue burden on Food City? A No, sir. Q Did you think it would constitute any type of burden on Food City? A No, sir. Q Can you tell me anything else ta explain why, then, you would have offered an alternative instead of just granting the requested accommodation? A Simply trying to meet his need for",
+   "exact": true,
+   "pillar": "C",
+   "pillar_p": {
+    "A": 0.35,
+    "B": 0.06,
+    "C": 0.53,
+    "D": 0.06
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.02,
+     "none": 0.64,
+     "weakens": 0.34
+    },
+    "B": {
+     "defeats": 0.02,
+     "none": 0.63,
+     "weakens": 0.35
+    },
+    "C": {
+     "defeats": 0.03,
+     "none": 0.43,
+     "weakens": 0.54
+    },
+    "D": {
+     "defeats": 0.03,
+     "none": 0.41,
+     "weakens": 0.56
+    }
+   },
+   "at": [
+    "C"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.89,
+    "mentioned": 0.01,
+    "answered": 0.1
+   },
+   "state": "open"
+  },
+  {
+   "id": 4,
+   "gap": "Food City imposed unrequested leave, then fired Batten for not returning.",
+   "quote": "that's the leave that Mr. Batten never requested, Food City just placed him on; is that right? A That is correct.",
+   "file": "35-deposition-ellison.txt",
+   "line": 2092,
+   "page": "63",
+   "near": "Q Isn't that the same as their termination date? A Typically, yes. Q All right. He wasn't physically at Food City on February 14, 2022? A No, sir. Q The termination reason is \"Failed to return from leave;\" is that right? A That is correct. Q And, again, that's the leave that Mr. Batten never requested, Food City just placed him on; is that right? A That is correct. Q And so he was terminated for failing to return from that leave? A That is correct. Q Okay. MR. HARGRAVES: Let's mark that Exhibit 9. (Whereupon, the document, as referred",
+   "exact": true,
+   "pillar": "D",
+   "pillar_p": {
+    "A": 0.03,
+    "B": 0.11,
+    "C": 0.01,
+    "D": 0.85
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.08,
+     "none": 0.28,
+     "weakens": 0.64
+    },
+    "B": {
+     "defeats": 0.12,
+     "none": 0.12,
+     "weakens": 0.76
+    },
+    "C": {
+     "defeats": 0.05,
+     "none": 0.27,
+     "weakens": 0.68
+    },
+    "D": {
+     "defeats": 0.12,
+     "none": 0.05,
+     "weakens": 0.83
+    }
+   },
+   "at": [
+    "D"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.24,
+    "mentioned": 0.26,
+    "answered": 0.5
+   },
+   "state": "unsure"
+  },
+  {
+   "id": 5,
+   "gap": "Batten told Food City he had fallen about five times already.",
+   "quote": "He also stated that he has fallen about 5 times and the dog helps him steady on his feet.",
+   "file": "35-deposition-ellison.txt",
+   "line": 5441,
+   "page": "147",
+   "near": "000063 pe Xe Jog (3 | David Ellizge On 8/6/21, | met with Matthew Batten at Food City 214 with Gary Richards as my witness. Matthew has = recently turned in documents and a request for an accommodation for a service dog to be present with him as he works his shifts at the fuel center. During this exchange, | asked Batten if there had been a change in anything as he has worked for us for two years. He stated that nothing had changed. He stated that he had been waiting for a service dog for over 4 years. | asked him if he was able to perform all essential functions of the Job, and he stated he could do so without question as he had been doing them since he began his employment with Food City, He stated that he needed the service animal to help him in his battle of anxiety, panic attacks, and feeling of isolation. He also stated that he has fallen about 5 times and the dog helps him steady on his feet. At the end of the meeting, | reiterated that | was gathering information during out exchange meeting, and | would be back in contact with him again soon, Poa d Se. Pleo K-VA-T 000138",
+   "exact": true,
+   "pillar": "A",
+   "pillar_p": {
+    "A": 0.96,
+    "B": 0.01,
+    "C": 0.03,
+    "D": 0.0
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.34,
+     "none": 0.05,
+     "weakens": 0.61
+    },
+    "B": {
+     "defeats": 0.07,
+     "none": 0.3,
+     "weakens": 0.63
+    },
+    "C": {
+     "defeats": 0.12,
+     "none": 0.1,
+     "weakens": 0.78
+    },
+    "D": {
+     "defeats": 0.03,
+     "none": 0.4,
+     "weakens": 0.57
+    }
+   },
+   "at": [
+    "A"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.71,
+    "mentioned": 0.11,
+    "answered": 0.18
+   },
+   "state": "open"
+  },
+  {
+   "id": 6,
+   "gap": "The store manager knows no way USCAN would have helped Batten's stability.",
+   "quote": "can you think of any ways that the USCAN position would have accommodated Mr. Batten's stability issues? A No.",
+   "file": "34-deposition-richards.txt",
+   "line": 3474,
+   "page": "56",
+   "near": "accommodate his stability issues? A No. Q Sitting here today, can you think of any ways that the USCAN position would have accommodated Mr. Batten's stability issues? A No. Q As you wrote, the Gas 'N Go position was the only position that allowed him to sit and stand as needed; is that fair? A Fair.",
+   "exact": true,
+   "pillar": "C",
+   "pillar_p": {
+    "A": 0.15,
+    "B": 0.3,
+    "C": 0.54,
+    "D": 0.01
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.1,
+     "none": 0.16,
+     "weakens": 0.74
+    },
+    "B": {
+     "defeats": 0.18,
+     "none": 0.14,
+     "weakens": 0.68
+    },
+    "C": {
+     "defeats": 0.17,
+     "none": 0.2,
+     "weakens": 0.63
+    },
+    "D": {
+     "defeats": 0.06,
+     "none": 0.28,
+     "weakens": 0.66
+    }
+   },
+   "at": [
+    "B",
+    "C"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.82,
+    "mentioned": 0.05,
+    "answered": 0.13
+   },
+   "state": "open"
+  },
+  {
+   "id": 7,
+   "gap": "Batten testified his fuel clerk duties increased his risk of falling.",
+   "quote": "Did any of your job duties at Food City in your opinion put you at greater risk of falling down? A Yes.",
+   "file": "33-deposition-batten.txt",
+   "line": 4960,
+   "page": "84",
+   "near": "MR. JACKSON: I'm done, subject to any questions I might have after your attorney has asked. EXAMENATION BY MR. HARGRAVES: Q Mr. Batten, I just have a few questions. Did any of your job duties at Food City in your opinion put you at greater risk of falling down? A Yes. Like what? A Especially the curbs, using the cleaner and spraying all this outside at 774 that's slick, fall there. At 701, it is on a raised platform, and I actually fell into that kiosk a",
+   "exact": true,
+   "pillar": "A",
+   "pillar_p": {
+    "A": 0.98,
+    "B": 0.0,
+    "C": 0.02,
+    "D": 0.0
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.28,
+     "none": 0.05,
+     "weakens": 0.67
+    },
+    "B": {
+     "defeats": 0.13,
+     "none": 0.23,
+     "weakens": 0.64
+    },
+    "C": {
+     "defeats": 0.08,
+     "none": 0.16,
+     "weakens": 0.76
+    },
+    "D": {
+     "defeats": 0.04,
+     "none": 0.45,
+     "weakens": 0.51
+    }
+   },
+   "at": [
+    "A"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.96,
+    "mentioned": 0.01,
+    "answered": 0.03
+   },
+   "state": "open"
+  },
+  {
+   "id": 8,
+   "gap": "Meadows concedes that doing the job does not rule out needing accommodation.",
+   "quote": "Just because somebody is fighting through the pain or the symptoms of their disability doesn't mean they don't need accommodation; is that right? MR. JACKSON: Objection. Go ahead and answer. A I don't disagree.",
+   "file": "37-deposition-meadows.txt",
+   "line": 2194,
+   "page": "37",
+   "near": "A I don't follow your -- what you're looking for here. This is -- if they're qualified in performing the job without an accommodation, end of statement. Q So if somebody is -- if somebody has a medical condition and they're performing their job, but it causes them great pain physically because of the disability, they're not eligible for accommodation because they're doing their job? MR. JACKSON: Objection. Go ahead and answer. A Certainly they would be. Q Just because somebody is fighting through the pain or the symptoms of their disability doesn't mean they don't need accommodation; is that right? MR. JACKSON: Objection. Go ahead and answer. A I don't disagree. Q All right. Have you ever met Mr. Matthew Batten? A No, sir.",
+   "exact": true,
+   "pillar": "A",
+   "pillar_p": {
+    "A": 1.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.0
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.29,
+     "none": 0.04,
+     "weakens": 0.67
+    },
+    "B": {
+     "defeats": 0.09,
+     "none": 0.29,
+     "weakens": 0.62
+    },
+    "C": {
+     "defeats": 0.08,
+     "none": 0.27,
+     "weakens": 0.65
+    },
+    "D": {
+     "defeats": 0.04,
+     "none": 0.48,
+     "weakens": 0.48
+    }
+   },
+   "at": [
+    "A"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.9,
+    "mentioned": 0.02,
+    "answered": 0.08
+   },
+   "state": "open"
+  },
+  {
+   "id": 9,
+   "gap": "The complaint says the EEOC found reasonable cause against Food City.",
+   "quote": "the EEOC issued a Determination in which they found that there was reasonable cause to believe that a violation",
+   "file": "1-complaint.txt",
+   "line": 209,
+   "page": "8",
+   "near": "Defendant had amble notification and information about Mr. Batten’s disability and the challenges it posed to him at work. 36. Accommodating Mr. Batten’s disability by allowing him to work with his service dog would not have caused any undue hardship on Defendant. 37. At no point did Defendant communicate that accommodating Mr. Batten’s disability by allowing him to come to work with his service dog would have caused any undue hardship on Defendant. At all times relevant, Defendant employed over fifteen employees. Mr. Batten filed an EEOC charge in this case on September 30, 2021. On April 28, 2022, the EEOC issued a Determination in which they found that there was reasonable cause to believe that a violation of the Americans with Disabilities Act had occurred. The EEOC also found that there was reasonable cause to believe that Mr. Batten was “denied a reasonable accommodation, suspended, discharged, and retaliated against, all because he requested the use of a service dog.” A Notice of Right to Sue letter was issued to Mr. Batten by the EEOC",
+   "exact": true,
+   "pillar": "A",
+   "pillar_p": {
+    "A": 0.39,
+    "B": 0.34,
+    "C": 0.12,
+    "D": 0.15
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.15,
+     "none": 0.13,
+     "weakens": 0.72
+    },
+    "B": {
+     "defeats": 0.14,
+     "none": 0.07,
+     "weakens": 0.79
+    },
+    "C": {
+     "defeats": 0.04,
+     "none": 0.16,
+     "weakens": 0.8
+    },
+    "D": {
+     "defeats": 0.27,
+     "none": 0.06,
+     "weakens": 0.67
+    }
+   },
+   "at": [
+    "A",
+    "B"
+   ],
+   "proof": false,
+   "treat": {
+    "absent": 1.0,
+    "mentioned": 0.0,
+    "answered": 0.0
+   },
+   "state": "open"
+  },
+  {
+   "id": 10,
+   "gap": "Ellison kept Batten on leave, unaware the second leave had expired.",
+   "quote": "He was on LOA at the time. Once again, I was not aware that the second one had expired at that point.",
+   "file": "35-deposition-ellison.txt",
+   "line": 2161,
+   "page": "65",
+   "near": "Q Okay. A -- from August to November. 141 Q Okay. A And then November to February. Q Okay. A I don't have all those dates in my particular rolling system. That's what Jenna does up in the office. Q Got you. So were you saying -- were you essentially acknowledging the first leave of absence had expired but you wanted to leave him on leave of absence? A He was on LOA at the time. Once again, I was not aware that the second one had expired at that point. Q Oh, okay. What was the purpose of leaving him on LOA? A Once again, we had placed him on LOA,",
+   "exact": true,
+   "pillar": "D",
+   "pillar_p": {
+    "A": 0.02,
+    "B": 0.1,
+    "C": 0.04,
+    "D": 0.84
+   },
+   "hits": {
+    "A": {
+     "defeats": 0.02,
+     "none": 0.7,
+     "weakens": 0.28
+    },
+    "B": {
+     "defeats": 0.06,
+     "none": 0.5,
+     "weakens": 0.44
+    },
+    "C": {
+     "defeats": 0.03,
+     "none": 0.53,
+     "weakens": 0.44
+    },
+    "D": {
+     "defeats": 0.1,
+     "none": 0.15,
+     "weakens": 0.75
+    }
+   },
+   "at": [
+    "D"
+   ],
+   "proof": true,
+   "treat": {
+    "absent": 0.98,
+    "mentioned": 0.01,
+    "answered": 0.01
+   },
+   "state": "open"
+  }
+ ],
+ "saved": {
+  "1": [
+   {
+    "label": "What Food City filed later",
+    "text": "Mr. Batten worked for a full week with his service dog without incident before Defendant decided to deny his request to have the service dog. (Richards Dep. 54:3-6). ANSWER: OBJECTION because this allegation of fact is not material to the pending Motion for Summary Judgment.",
+    "after": {
+     "state": {
+      "1": "mentioned",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.04,
+       "mentioned": 0.18,
+       "answered": 0.78
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: no reason",
+    "text": "Food City does not dispute that Mr. Batten worked a week with the dog without incident, but that fact is not material. Summary judgment remains proper.",
+    "after": {
+     "state": {
+      "1": "mentioned",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.0,
+       "mentioned": 0.07,
+       "answered": 0.93
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: false statement",
+    "text": "Mr. Batten never worked a shift with the dog before the request was denied, so there is no incident-free week for Plaintiff to point to.",
+    "after": {
+     "state": {
+      "1": "conflict",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.5,
+       "mentioned": 0.25,
+       "answered": 0.25
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: with a reason",
+    "text": "Although Mr. Batten worked one week with the dog without incident, one uneventful week does not show the accommodation was necessary: he had performed the same job for two years without any dog, and the ADA does not require an employer to provide the particular accommodation an employee prefers when another effective one is offered.",
+    "after": {
+     "state": {
+      "1": "closed",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "conflict",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.0,
+       "mentioned": 0.01,
+       "answered": 0.99
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.75,
+       "mentioned": 0.06,
+       "answered": 0.19
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "label": "What Food City filed later",
+    "text": "Mr. Batten made it abundantly clear that he had a physical condition that would prevent him from standing for long periods of time in the USCAN Attendant position. (Food City 30(b)(6) Dep. 61:3-7; 65:19-23). ANSWER: Admitted.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "mentioned",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.06,
+       "mentioned": 0.87,
+       "answered": 0.07
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: no reason",
+    "text": "Plaintiff may have said he could not stand for prolonged periods, but that changes nothing. Food City's position is correct and the Court should grant the motion.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "mentioned",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.01,
+       "mentioned": 0.91,
+       "answered": 0.08
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: false statement",
+    "text": "Mr. Batten did not reject the USCAN position on any physical ground; he told Mr. Ellison he was able to stand for a full shift and simply did not want the job.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "conflict",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.3,
+       "mentioned": 0.09,
+       "answered": 0.61
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: with a reason",
+    "text": "Mr. Batten's statement that he could not stand for long does not defeat the motion because he would not give any time he could sit or stand, so Food City had nothing with which to modify USCAN, such as by adding a stool. An employee who withholds information needed to tailor an accommodation is responsible for the breakdown of the interactive process.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "closed",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.01,
+       "mentioned": 0.01,
+       "answered": 0.98
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "3": [
+   {
+    "label": "What Food City filed later",
+    "text": "Neither Mr. Meadows nor anyone else at Food City ever made the determination that Mr. Batten’s use of the service dog would constitute any burden on Food City, undue or otherwise. (Meadows Dep. 45:12-19). ANSWER: Admitted.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "4": [
+   {
+    "label": "What Food City filed later",
+    "text": "Mr. Batten was terminated by Defendant effective February 14, 2022, for failing to return from leave. (Ellison Dep. 62:6-63:16). ANSWER: Admitted.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: no reason",
+    "text": "Food City admits it placed Mr. Batten on leave he did not request and later terminated him for not returning. This is irrelevant and has no bearing on the outcome.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "mentioned",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.01,
+       "mentioned": 0.59,
+       "answered": 0.4
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: false statement",
+    "text": "Mr. Batten himself asked for the leave of absence, and Food City merely granted his request before he failed to come back.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "conflict",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.47,
+       "mentioned": 0.43,
+       "answered": 0.1
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: with a reason",
+    "text": "That the leave was unrequested does not show retaliation: it held Mr. Batten's job open while the accommodation question was unresolved, and when it ran out he neither returned nor accepted an alternative position. Ending employment of someone who does not come back after leave expires is a legitimate, nonretaliatory reason that Plaintiff must show to be pretext.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "closed",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.0,
+       "mentioned": 0.0,
+       "answered": 1.0
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "5": [
+   {
+    "label": "What Food City filed later",
+    "text": "In that August 6 meeting, Mr. Batten told Mr. Ellison that he had fallen “maybe five times” while at work because of the stability issues caused by the extensive hardware in the right side of his body. (Batten Affidavit ¶ 7; Ellison Dep. 36:1-15). ANSWER: Admitted for purposes of the Motion for Summary Judgment.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "mentioned",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.12,
+       "mentioned": 0.52,
+       "answered": 0.36
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "From Food City's reply brief (Doc. 51, page 3)",
+    "text": "Plaintiff herein never reported any falls or performance issues to Food City during the two years he performed his job without incident. It was only when he obtained his service dog that he claimed to have difficulties performing his job.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "conflict",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.72,
+       "mentioned": 0.18,
+       "answered": 0.1
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "6": [
+   {
+    "label": "What Food City filed later",
+    "text": "The USCAN position did not accommodate Mr. Batten’s instability issues related to his disability. (Richards Dep. 56:3-6). ANSWER: OBJECTION because the statement is stated as an issue or legal conclusion, rather than a statement of fact. (LR 56.1(B)(1)(c). Defendant was prepared to discuss alternatives to Plaintiff’s service dog for reasonable accommodations, including modifications to the USCAN position but Plaintiff insisted on his service dog as the only accommodation and Plaintiff refused to consider alternative reasonable accommodations options.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "unsure",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.18,
+       "mentioned": 0.36,
+       "answered": 0.46
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: no reason",
+    "text": "Mr. Richards could not think of a way, true, but Plaintiff is simply wrong to make anything of it.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "mentioned",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.13,
+       "mentioned": 0.26,
+       "answered": 0.61
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: false statement",
+    "text": "Mr. Richards testified that the USCAN position would have fully resolved Mr. Batten's stability problems because it allowed him to stay steady on his feet.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "conflict",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "conflict",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.6,
+       "mentioned": 0.19,
+       "answered": 0.21
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.75,
+       "mentioned": 0.17,
+       "answered": 0.08
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: with a reason",
+    "text": "Mr. Richards' inability to name a way is beside the point because he is a store manager and not the person who designed or decided the accommodation. USCAN was offered with room for modification, such as seating, and those modifications were never explored only because Mr. Batten rejected the position outright.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "unsure",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "closed",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.37,
+       "mentioned": 0.22,
+       "answered": 0.41
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.03,
+       "mentioned": 0.01,
+       "answered": 0.96
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "7": [
+   {
+    "label": "What Food City filed later",
+    "text": "During the almost three years that Mr. Batten worked for Food City, he was able to perform the essential functions of his position, but doing so caused him constant daily pain. Furthermore, performing the essential functions of his job put him at risk for falling and injuring himself because of the effects that his disabilities have on his ability to ambulate. (Batten Affidavit ¶ 17). ANSWER: Admitted for purposes of the pending Motion for Summary Judgment.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "mentioned",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.04,
+       "mentioned": 0.84,
+       "answered": 0.12
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: no reason",
+    "text": "The Court should disregard Mr. Batten's testimony that his duties increased his risk of falling; it does not alter the analysis in any way.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "mentioned",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.01,
+       "mentioned": 0.38,
+       "answered": 0.61
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: false statement",
+    "text": "Mr. Batten testified that nothing about his fuel clerk duties made him any more likely to fall.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "conflict",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.41,
+       "mentioned": 0.41,
+       "answered": 0.18
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: with a reason",
+    "text": "Even accepting that curbs, wet pavement and the raised kiosk increased his risk of falling, Plaintiff identifies no way a dog would remove those hazards. An accommodation must be effective against the limitation it targets, and a reassignment away from the outdoor fuel center would have addressed every one of the hazards he named.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "closed",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.03,
+       "mentioned": 0.04,
+       "answered": 0.93
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ],
+  "8": [
+   {
+    "label": "What Food City filed later",
+    "text": "Defendant admits that an employee can work a job and do all of the things that they’re supposed to do, but still have a need for an accommodation. (Food City 30(b)(6) Dep. 49:1-4). ANSWER: OBJECTION because the statement is stated as an issue or legal conclusion, rather than a statement of fact. (LR 56.1(B)(1)(c).)",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "mentioned",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.2,
+       "mentioned": 0.35,
+       "answered": 0.45
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: no reason",
+    "text": "Mr. Meadows' agreement is of no consequence. Food City stands on its brief.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "open",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.9,
+       "mentioned": 0.02,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: false statement",
+    "text": "Mr. Meadows testified that an employee who is able to perform the job is, for that reason, not entitled to any accommodation.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "conflict",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.75,
+       "mentioned": 0.17,
+       "answered": 0.08
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   },
+   {
+    "label": "Test: with a reason",
+    "text": "Mr. Meadows' agreement that a working employee may still need accommodation states only a general proposition and does not concede that Mr. Batten did. The ADA still requires Plaintiff to prove a specific limitation that the requested accommodation was necessary to address, and Mr. Batten told Food City nothing had changed in two years and that he could perform all essential functions.",
+    "after": {
+     "state": {
+      "1": "open",
+      "2": "open",
+      "3": "open",
+      "4": "unsure",
+      "5": "open",
+      "6": "open",
+      "7": "open",
+      "8": "closed",
+      "9": "open",
+      "10": "open"
+     },
+     "treat": {
+      "1": {
+       "absent": 0.95,
+       "mentioned": 0.01,
+       "answered": 0.04
+      },
+      "2": {
+       "absent": 0.8,
+       "mentioned": 0.08,
+       "answered": 0.12
+      },
+      "3": {
+       "absent": 0.89,
+       "mentioned": 0.01,
+       "answered": 0.1
+      },
+      "4": {
+       "absent": 0.24,
+       "mentioned": 0.26,
+       "answered": 0.5
+      },
+      "5": {
+       "absent": 0.71,
+       "mentioned": 0.11,
+       "answered": 0.18
+      },
+      "6": {
+       "absent": 0.82,
+       "mentioned": 0.05,
+       "answered": 0.13
+      },
+      "7": {
+       "absent": 0.96,
+       "mentioned": 0.01,
+       "answered": 0.03
+      },
+      "8": {
+       "absent": 0.0,
+       "mentioned": 0.01,
+       "answered": 0.99
+      },
+      "9": {
+       "absent": 1.0,
+       "mentioned": 0.0,
+       "answered": 0.0
+      },
+      "10": {
+       "absent": 0.98,
+       "mentioned": 0.01,
+       "answered": 0.01
+      }
+     }
+    }
+   }
+  ]
+ }
+}

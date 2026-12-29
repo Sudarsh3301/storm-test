@@ -1,0 +1,202 @@
+[
+ {
+  "list": "agents",
+  "id": 5,
+  "used": "yes",
+  "para": 71,
+  "page_42": null,
+  "evidence": "Mr. Batten did nothing to prevent Defendant from offering him a modification to the USCAN position",
+  "reply": "substantive objection",
+  "why": "Same fact, that Batten did not block a modification addressing stability."
+ },
+ {
+  "list": "first list",
+  "id": 6,
+  "used": "yes",
+  "para": 33,
+  "page_42": null,
+  "evidence": "The USCAN position did not accommodate Mr. Batten’s instability issues related to his disability.",
+  "reply": "substantive objection",
+  "why": "Cites the same Richards testimony and states it as a flat fact."
+ },
+ {
+  "list": "agents",
+  "id": 6,
+  "used": "yes",
+  "para": 33,
+  "page_42": null,
+  "evidence": "The USCAN position did not accommodate Mr. Batten’s instability issues related to his disability.",
+  "reply": "substantive objection",
+  "why": "Same substance as the store manager's inability to name any stability benefit."
+ },
+ {
+  "list": "agents",
+  "id": 1,
+  "used": "partly",
+  "para": 23,
+  "page_42": null,
+  "evidence": "Mr. Batten told Mr. Ellison that he had issues related to anxiety, isolation, and stability.",
+  "reply": "admitted",
+  "why": "Batten's report is stated, but not the manager's lack of any reason to dispute it."
+ },
+ {
+  "list": "first list",
+  "id": 2,
+  "used": "yes",
+  "para": 40,
+  "page_42": null,
+  "evidence": "USCAN position would not work for him because he could not physically do it",
+  "reply": "substantive objection",
+  "why": "Same rejection and standing reason (also admitted in substance at ¶¶36 and 41)."
+ },
+ {
+  "list": "first list",
+  "id": 4,
+  "used": "partly",
+  "para": null,
+  "page_42": 24,
+  "evidence": "Mr. Batten was placed on a leave of absence and then terminated from his job.",
+  "reply": "none",
+  "why": "Leave then termination is stated, but not that the leave was unrequested."
+ },
+ {
+  "list": "agents",
+  "id": 4,
+  "used": "yes",
+  "para": 58,
+  "page_42": null,
+  "evidence": "Defendant did not reach out to Mr. Batten after initiating Mr. Batten’s personal leave of absence",
+  "reply": "substantive objection",
+  "why": "Same fact of no further contact or discussion after leave began."
+ },
+ {
+  "list": "agents",
+  "id": 2,
+  "used": "yes",
+  "para": 61,
+  "page_42": null,
+  "evidence": "an employee can work a job and do all of the things that they’re supposed to do, but still",
+  "reply": "substantive objection",
+  "why": "Same concession, made through the corporate representative rather than Meadows."
+ },
+ {
+  "list": "first list",
+  "id": 7,
+  "used": "yes",
+  "para": 7,
+  "page_42": null,
+  "evidence": "performing the essential functions of his job put him at risk for falling and injuring himself",
+  "reply": "admitted",
+  "why": "Same fact, sourced to Batten's affidavit instead of his deposition."
+ },
+ {
+  "list": "agents",
+  "id": 10,
+  "used": "partly",
+  "para": null,
+  "page_42": 24,
+  "evidence": "Mr. Batten was placed on a leave of absence and then terminated from his job.",
+  "reply": "none",
+  "why": "The imposed leave is stated, but not that Batten said he did not want it."
+ },
+ {
+  "list": "first list",
+  "id": 1,
+  "used": "yes",
+  "para": 57,
+  "page_42": null,
+  "evidence": "Mr. Batten worked for a full week with his service dog without incident",
+  "reply": "not material",
+  "why": "Identical fact."
+ },
+ {
+  "list": "agents",
+  "id": 8,
+  "used": "no",
+  "para": null,
+  "page_42": null,
+  "evidence": "",
+  "reply": "none",
+  "why": "Nothing says the HR director told Ellison to terminate; ¶75 gives only failure to return."
+ },
+ {
+  "list": "agents",
+  "id": 9,
+  "used": "no",
+  "para": null,
+  "page_42": null,
+  "evidence": "",
+  "reply": "none",
+  "why": "Nothing calls the leave unusual or attributes the leave decision to Meadows."
+ },
+ {
+  "list": "first list",
+  "id": 3,
+  "used": "yes",
+  "para": 52,
+  "page_42": null,
+  "evidence": "Mr. Meadows stated that he had absolutely no problem with Mr. Batten’s use of his service animal.",
+  "reply": "admitted",
+  "why": "Same point in other words, reinforced by ¶51 on burden."
+ },
+ {
+  "list": "agents",
+  "id": 3,
+  "used": "partly",
+  "para": 58,
+  "page_42": null,
+  "evidence": "Defendant did not reach out to Mr. Batten after initiating Mr. Batten’s personal leave of absence",
+  "reply": "substantive objection",
+  "why": "That the exchange stopped is stated, but not the admission that it should have continued."
+ },
+ {
+  "list": "agents",
+  "id": 7,
+  "used": "partly",
+  "para": 32,
+  "page_42": null,
+  "evidence": "offered Mr. Batten a position inside the store in the USCAN Cashier position to help with Mr. Batten’s anxiety",
+  "reply": "admitted",
+  "why": "Gives anxiety as the stated purpose, but never says stability was not communicated."
+ },
+ {
+  "list": "first list",
+  "id": 9,
+  "used": "no",
+  "para": null,
+  "page_42": null,
+  "evidence": "",
+  "reply": "none",
+  "why": "No mention of the EEOC or a reasonable cause determination."
+ },
+ {
+  "list": "first list",
+  "id": 10,
+  "used": "no",
+  "para": null,
+  "page_42": null,
+  "evidence": "",
+  "reply": "none",
+  "why": "No mention of a second leave expiring or Ellison's unawareness."
+ },
+ {
+  "list": "first list",
+  "id": 8,
+  "used": "yes",
+  "para": 61,
+  "page_42": null,
+  "evidence": "an employee can work a job and do all of the things that they’re supposed to do, but still",
+  "reply": "substantive objection",
+  "why": "Same concession, made through the corporate representative rather than Meadows."
+ },
+ {
+  "list": "first list",
+  "id": 5,
+  "used": "yes",
+  "para": 24,
+  "page_42": null,
+  "evidence": "Mr. Batten told Mr. Ellison that he had fallen “maybe five times” while at work",
+  "reply": "admitted",
+  "why": "Same fact."
+ }
+]

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Storm Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#dfe6ee;--stone:#f7f9fb;--ink:#16243a;--dim:#54637a;--line:#b9c5d3;--hold:#17695a;--hit:#b3261e;--part:#8a5a00;--ui:"Instrument Sans",system-ui,sans-serif;--read:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 var(--ui)}button,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:16px 28px}h1{font-size:24px;font-weight:700;margin:0;letter-spacing:-.02em}header p{margin:0;color:var(--dim)}
+nav{margin-left:auto;display:flex;gap:4px;background:var(--stone);border-radius:10px;padding:4px}nav button{border:0;background:none;padding:8px 14px;border-radius:7px}nav button[aria-pressed=true]{background:var(--ink);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:28px;padding:8px 28px 32px;align-items:start}@media(max-width:1080px){main{grid-template-columns:1fr}}
+#say{font-size:21px;line-height:1.35;font-weight:500;margin:0 0 20px;max-width:46em;min-height:2.7em}
+#site{position:relative;display:grid;grid-template-columns:minmax(120px,1fr) minmax(150px,1.2fr) minmax(190px,1.5fr) minmax(96px,.8fr);column-gap:clamp(36px,5vw,84px);padding:8px 0 20px}
+#site svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.lane{display:flex;flex-direction:column;justify-content:space-around;gap:12px;position:relative}
+.n{position:relative;border:2px solid var(--g);border-radius:10px;background:var(--stone);padding:10px 12px;font-size:15px;line-height:1.35;transition:opacity .2s,border-color .4s;text-align:left;width:100%}.n small{display:block;font-size:13.5px;font-weight:600;color:var(--g)}
+.n.claim{background:var(--g);color:#fff;font-weight:600;padding:16px 14px}.n.claim small{color:#fff;font-weight:400;margin-top:4px}.n.pil{font-weight:600}.n.gap{border-width:1.5px;animation:hit .45s cubic-bezier(.2,.9,.3,1) both}.n.src2{border:0;background:none;padding:4px 0 4px 10px;font-size:14px;color:var(--dim)}
+.n.reply{border-style:dashed;margin-top:-6px;margin-left:26px;width:calc(100% - 26px);font-size:14px}
+.n[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.n[aria-pressed=true] small{color:#fff}
+#site.pick .n:not(.on){opacity:.32}#site path{fill:none;stroke:var(--g);stroke-width:2;transition:opacity .2s}#site.pick path:not(.on){opacity:.1}path.sup{stroke-width:3}path.cut{stroke-dasharray:5 5}#site path.ev{stroke-width:1}
+[data-g=plain]{--g:#64748b}[data-g=standing]{--g:var(--hold)}[data-g=attacked]{--g:var(--hit)}
+[data-g=open],[data-g=conflict]{--g:var(--hit)}[data-g=unsure],[data-g=mentioned]{--g:var(--part)}[data-g=closed]{--g:var(--hold)}[data-g=none]{--g:var(--dim)}
+@keyframes hit{from{opacity:0;transform:translateX(50px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ground{background:var(--ink);color:#fff;padding:12px 18px;border-radius:8px}
+aside{background:var(--stone);border-radius:12px;padding:22px;position:sticky;top:12px}aside h3{font-size:19px;line-height:1.3;margin:0 0 12px}aside p{margin:0 0 12px}
+blockquote{font:17px/1.5 var(--read);margin:0 0 6px;padding:12px 14px;background:#fff;border-radius:6px}mark{background:#ffe08a;color:inherit}.src{font-size:14px;color:var(--dim)}
+label{display:block;font-weight:600;margin:16px 0 6px}textarea{width:100%;min-height:112px;border:1px solid var(--line);border-radius:6px;padding:10px;background:#fff;font-family:var(--read)}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.act button{border:1px solid var(--ink);background:none;border-radius:7px;padding:8px 14px}.act .go{background:var(--ink);color:#fff}.act button:disabled{opacity:.5}
+.bar{display:block;height:7px;border-radius:4px;background:#0002;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g);transition:width .6s}.claim .bar{background:#fff5}.claim .bar i{background:#fff}.n em{display:block;font:400 13.5px/1.35 var(--ui);color:var(--dim);margin-top:4px}.n[data-first]{border-width:3px;background:#fdeceb}.try{margin:14px 0 0}.now{font-weight:600;color:var(--g)}nav button:disabled{opacity:.4;cursor:default}#ready{color:var(--g);font-weight:600;max-width:24em}#ready summary{cursor:pointer}#ready ul{margin:6px 0 0;padding-left:18px;font-weight:400;font-size:14px;color:var(--ink);max-height:40vh;overflow:auto}#ready small{display:block;font-weight:400;color:var(--dim)}#again{margin:-8px 0 12px;border:1px solid var(--ink);background:none;border-radius:7px;padding:4px 12px;font-size:14px}#court{margin-top:24px;background:var(--stone);border-radius:12px;padding:20px 22px;max-width:62em}#court h3{margin:0 0 8px}
+@media(max-width:760px){header,main{padding-left:14px;padding-right:14px}nav{margin-left:0;flex-wrap:wrap}main section{overflow-x:auto;min-width:0}#site{min-width:820px}aside{position:static}}
+</style></head><body>
+<header><h1>Storm Test</h1><p id="matter"></p><nav aria-label="Steps"></nav><div id="ready" hidden></div></header>
+<main><section><p id="say" aria-live="polite"></p><button id="again" hidden>Play again</button><div id="site"></div><div class="ground" id="ground"></div><div id="court" hidden></div></section><aside id="side"></aside></main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const STEPS=["As filed","Under attack","Repair","What happened"],NAME={open:"Not in the brief",mentioned:"Said, but no reason given",unsure:"Not sure: please read",closed:"Answered with a reason",conflict:"Conflicts with the record"};
+let E=[],M,step=0,sel=null,S={},T={},added={},B,born={},shown=null,timers=[];   // B = board, shown = attacks landed in a replay (null = all)
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches,seen=g=>!shown||shown.has(g.id),running=()=>M.run?.status==="running",canPlay=()=>M.run?.status==="done"&&M.attacks.some(g=>g.t!=null);
+const who=g=>g.file+":"+g.line+" "+g.gap;                                // the finished run numbers the attacks again, so the id is not the identity
+const RANK=["open","unsure","mentioned","closed","conflict"];
+const at=(g,p)=>g.at.includes(p),hit=(g,p)=>(g.hits?.[p]?.defeats??0)+(g.hits?.[p]?.weakens??0)/2;
+const live4=p=>M.attacks.filter(g=>seen(g)&&g.proof&&at(g,p)&&S[g.id]!=="closed");          // an allegation is shown, but it does not count
+const strength=p=>Math.round(100*(1-Math.max(0,...live4(p).map(g=>hit(g,p)))));    // same rule as graph.py
+const pillar=p=>live4(p).length?"attacked":"standing";
+const power=c=>Math[c.need==="any"?"max":"min"](...c.pillars.map(strength));
+const claim=c=>power(c)===100?"standing":"attacked";
+const bar=v=>`<span class="bar"><i style="width:${v}%"></i></span>`;
+function agent(p){                                                        // the agent that attacks this pillar
+  const a=M.run?.agents?.[p]; if(!a)return"";
+  const busy=a.status==="reading"||shown&&M.attacks.some(g=>g.agent===p&&!shown.has(g.id));
+  return `<em class="ag">Agent ${esc(p)}${busy?` is reading ${esc(M.run.passages??"the")} ${M.run.passages==null?"record":"passages"}…`:a.status==="failed"?" failed":`: ${esc(a.found)} found, ${esc(a.proved)} proved, ${Math.round(a.seconds)} s`}</em>`;
+}
+function ready(){
+  const e=$("#ready"),open=e.querySelector("details")?.open; e.hidden=!B; if(!B)return; e.dataset.g=B.ready?"closed":"open";
+  const say=B.ready?"Ready to file":`Not ready to file${B.open?`: ${B.open} open question${B.open>1?"s":""}`:""}`,list=B.blockers??[],note=`<small>${B.here?"Counted on this page":"From the Irys blackboard"}</small>`;
+  e.innerHTML=(list.length?`<details${open?" open":""}><summary title="${esc(list.join("\n"))}">${esc(say)}</summary><ul>${list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:esc(say))+note;
+}
+function draw(fresh){
+    document.querySelectorAll("nav button").forEach((b,i)=>{b.setAttribute("aria-pressed",i===step);b.disabled=running()&&i>1;if(i===3)b.hidden=!M.reveal});
+  const live=step>0,left=Object.values(S).filter(s=>s!=="closed").length,now=performance.now(),low=live?Math.min(...M.pillars.map(p=>strength(p.id))):100,first=low<100?M.pillars.find(p=>strength(p.id)===low).id:null;
+  const n1=M.attacks.length,top=first?`“${M.pillars.find(p=>p.id===first).text}” falls first. `:"";
+  $("#say").textContent=[`${M.ask??""} Its brief rests on ${M.pillars.length} arguments.`,
+    running()?`The agents are attacking. ${top}${n1} attack${n1===1?"":"s"} so far.`:shown?`Replaying the run: ${shown.size} of ${n1} attacks.`:(M.run?.status==="done"?`The agents finished in ${Math.round(M.run.seconds)} s. `:"")+(n1?`${top}The record holds ${n1} facts that the brief leaves out or does not fully state.`:"No attack was found."),
+    !n1?"There is no attack to answer.":left?`Select an attack, add a reply, and see if the argument gets stronger. ${left} of ${M.attacks.length} attacks are still open.`:"Every attack now has an answer in the brief.",M.reveal?.say??""][step];
+  const G=live?M.attacks.filter(seen):[],view=g=>step===3&&M.reveal?.gaps[g.id]?M.reveal.gaps[g.id].g:g.proof?S[g.id]:"none",on=new Set(),hub=g=>M.sources?.[g.file]??g.file,ix=g=>M.pillars.findIndex(p=>p.id===(g.at[0]??g.pillar));
+  const gs=[...G].sort((a,b)=>ix(a)-ix(b)||hit(b,b.at[0]??b.pillar)-hit(a,a.at[0]??a.pillar)),src=[...new Set(gs.map(hub))],pick=G.find(g=>g.id===sel);
+  G.forEach((g,i)=>{if(fresh===true||fresh&&fresh.has(who(g)))born[who(g)]=now+(fresh===true?i*70:0)});
+  const enter=g=>{const d=(born[who(g)]??-1e9)-now;return d>-450?`animation-delay:${d}ms`:"animation:none"};   // a redraw goes on with the animation, it does not start it again
+  if(pick){on.add("g"+pick.id).add("r"+pick.id).add("s"+src.indexOf(hub(pick)));M.pillars.forEach(p=>{if(at(pick,p.id)){on.add("p"+p.id);M.claims.forEach((c,i)=>c.pillars.includes(p.id)&&on.add("c"+i))}})}
+  const n=(k,cls,g,html,x="",tag="div")=>`<${tag} class="n ${cls} ${on.has(k)?"on":""}" id="${k}" data-g="${g}" ${x}>${html}</${tag}>`;
+  const C=M.claims.map((c,i)=>n("c"+i,"claim",live?claim(c):"plain",`${esc(c.name)}<small>${c.pillars.length>1?(c.need==="any"?"Any 1 of these is enough":"Needs all of these"):"Needs this 1"}</small>${live?bar(power(c)):""}`));
+  const P=M.pillars.map(p=>{const s=live?pillar(p.id):"plain";return n("p"+p.id,"pil",s,`${live?`${agent(p.id)}<small>${s==="standing"?(M.attacks.some(g=>seen(g)&&g.proof&&at(g,p.id))?"Every attack answered":running()||shown?"No attack yet":"No attack"):p.id===first?"Falls first":"Under attack"}${step===3&&M.reveal?.relied.includes(p.id)?". The judge relied on this":""}</small>`:""}${esc(p.text)}${live?`${bar(strength(p.id))}<em>${s==="standing"?"No open attack":`Strength ${strength(p.id)} of 100, ${live4(p.id).length} open`}</em>`:""}`,p.id===first?"data-first":"")});
+  const A=gs.map(g=>n("g"+g.id,"gap",view(g),`<small>${esc(step===3&&M.reveal?.gaps[g.id]?.label||(g.proof?NAME[S[g.id]]:"An allegation, not proof"))}</small>${esc(g.gap)}`,`data-id="${g.id}" aria-pressed="${g.id===sel}" style="${enter(g)}"`,"button")+(added[g.id]?n("r"+g.id,"reply",S[g.id],`<small>Your reply</small>${esc(added[g.id].slice(0,70))}…`):""));
+  const was={};$("#site").querySelectorAll(".bar i").forEach(i=>was[i.closest(".n").id]=i.style.width);
+  $("#site").className=pick?"pick":"";$("#site").innerHTML="<svg aria-hidden=true></svg>"+[C,P,A,src.map((s,i)=>n("s"+i,"src2","none",esc(s)))].map(l=>`<div class="lane">${l.join("")}</div>`).join("");
+  E=[...M.claims.flatMap((c,i)=>c.pillars.map(p=>["p"+p,"c"+i,"sup",live?pillar(p):"plain"])),...gs.flatMap(g=>[...M.pillars.filter(p=>at(g,p.id)).map(p=>["g"+g.id,"p"+p.id,S[g.id]==="closed"&&step!==3?"cut":"att",view(g),hit(g,p.id)]),["s"+src.indexOf(hub(g)),"g"+g.id,"ev","none"]])].map(e=>[...e.slice(0,4),!pick||on.has(e[0])&&on.has(e[1]),e[4]]);
+  $("#site").querySelectorAll(".bar i").forEach(i=>{const k=i.closest(".n").id,w=i.style.width;if(was[k]&&was[k]!==w){i.style.width=was[k];i.offsetWidth;i.style.width=w}});   // bars move from the old value
+  wires();ready(); $("#again").hidden=step!==1||!canPlay()||still;
+  $("#ground").textContent=M.ground??""; $("#court").hidden=step!==3||!M.reveal; if(M.reveal)$("#court").innerHTML=M.reveal.court;
+  side();
+}
+function wires(){                                                         // arrows run from right to left: source, attack, pillar, claim
+  const o=$("#site").getBoundingClientRect(),box=k=>{const r=document.getElementById(k).getBoundingClientRect();return{l:r.left-o.left,r:r.right-o.left,y:r.top-o.top+r.height/2,h:r.height}},into={},seen={};
+  E.forEach(e=>into[e[1]]=(into[e[1]]||0)+1);
+  $("#site svg").innerHTML=`<defs>${["plain","standing","attacked","open","unsure","mentioned","closed","none"].map(g=>`<marker id="m-${g}" data-g="${g}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--g);stroke:none;opacity:1"/></marker>`).join("")}</defs>`
+  +[...E].sort((a,b)=>box(a[0]).y-box(b[0]).y).map(([a,b,c,g,on,w])=>{const s=box(a),t=box(b),k=seen[b]=(seen[b]||0)+1,y=t.y+(k-(into[b]+1)/2)*Math.min(16,(t.h-14)/into[b]),x=c==="ev"?s.l+4:s.l,m=(x-t.r)*.5;return `<path class="${c} ${on?"on":""}" data-g="${g}" ${w?`style="stroke-width:${(1+4*w).toFixed(1)}"`:""} d="M${x} ${s.y}C${x-m} ${s.y} ${t.r+m} ${y} ${t.r+2} ${y}" ${c==="ev"?"":`marker-end="url(#m-${g})"`}/>`}).join("");
+}
+$("#site").addEventListener("animationend",()=>wires());addEventListener("resize",()=>M&&wires());document.fonts?.ready.then(()=>M&&wires());
+function side(){
+  const g=M.attacks.find(x=>x.id===sel),e=$("#side"); if(!g||step===0){e.innerHTML=step===0?`<h3>${esc(M.title)}</h3><p>${esc(M.court)}</p>${M.side?`<p>You are ${esc(M.side)}.</p>`:""}<div class="act"><button class="go" id="start">Show the attacks</button></div>`:M.attacks.length?"<h3>Select a red node</h3><p>You will see the exact words, the file and the page.</p>":`<h3>${running()?"No attack yet":"No attacks"}</h3>`;$("#start")?.addEventListener("click",()=>{go(1);if(canPlay())play()});return}
+  const i=g.near.indexOf(g.quote),near=i<0?`<mark>${esc(g.quote)}</mark>`:esc(g.near.slice(Math.max(0,i-220),i).replace(/^\S*\s/,""))+`<mark>${esc(g.quote)}</mark>`+esc(g.near.slice(i+g.quote.length,i+g.quote.length+160).replace(/\s\S*$/,""));
+  const r=M.reveal?.gaps[g.id],saved=M.saved?.[g.id]??[],mine=added[g.id];
+  e.innerHTML=`<h3>${esc(g.gap)}</h3><blockquote>${near}</blockquote><p class="src">${esc(g.file)}, page ${esc(g.page)}, line ${g.line}. ${g.exact?"Code found these words in the file.":"Code did not find these words. Check the file."}${g.proof?"":" The other side only claims this, so it does not count in the strength."}</p><p class="now" data-g="${S[g.id]}">${NAME[S[g.id]]}${S[g.id]===g.state?`<span class="src"> (model confidence ${Math.round(100*Math.max(...Object.values(T[g.id])))}%)</span>`:""}</p>`
+  +(S[g.id]==="conflict"?`<p>This reply conflicts with the words above. Check it before you file.</p>`:S[g.id]==="mentioned"&&mine?`<p>The other side can still use this fact. Say why it does not hurt.</p>`:"")
+  +(step===3&&r?`<p>${r.html}</p>`:step===2?`<label for="t">Add your reply to the brief</label><textarea id="t">${esc(added[g.id]??"")}</textarea><div class="act"><button class="go" id="ck">Check this reply</button></div>${saved.length?`<p class="src try">Or try a saved reply:</p><div class="act">${saved.map((x,i)=>`<button data-s="${i}">${esc(x.label)}</button>`).join("")}</div>`:""}<p id="msg" class="src" role="status"></p>`:"");
+  e.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{$("#t").value=saved[b.dataset.s].text;check(g)});$("#ck")?.addEventListener("click",()=>check(g));
+}
+function merge(texts){                                                      // saved answers: each gap keeps its best state, a conflict always shows
+  const all=Object.values(M.saved??{}).flat(),A=texts.map(t=>all.find(x=>x.text===t)?.after); if(A.includes(undefined))return null;
+  const r={state:{},treat:{}};M.attacks.forEach(({id,state,treat})=>{r.state[id]=state;r.treat[id]=treat;A.forEach(a=>{if(RANK.indexOf(a.state[id])>RANK.indexOf(r.state[id])){r.state[id]=a.state[id];r.treat[id]=a.treat[id]}})});return r;
+}
+async function check(g){
+  const t=$("#t").value.trim(),b=$("#ck"); const next={...added}; if(t)next[g.id]=t; else delete next[g.id];
+  b.disabled=true;$("#msg").textContent="Checking the new text against every gap…"; const t0=performance.now(); let r,note;
+  try{const q=await fetch("check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({texts:Object.values(next)})});if(!q.ok)throw 0;r=await q.json();note=`Checked live in ${((performance.now()-t0)/1000).toFixed(1)} s.`}
+  catch{if(r=merge(Object.values(next)))note="Saved answer. The live check needs the local server.";else{b.disabled=false;$("#msg").textContent="The live check did not run. Start server.py, then try again.";return}}
+  added=next;S=r.state;T=r.treat;B=M.board&&(r.board??count());draw();$("#msg").textContent=note;
+}
+const count=()=>{const o=M.attacks.filter(g=>S[g.id]!=="closed");const no=Object.entries(M.run?.agents??{}).filter(([,a])=>a.status==="failed").map(([p])=>`The attack on argument ${p} failed`);return{ready:!o.length&&!no.length,open:o.length,blockers:[...o.map(g=>g.gap),...no],here:true}};   // no blackboard answer
+function reset(){added={};S={};T={};B=M.board;M.attacks.forEach(g=>{S[g.id]=g.state??"open";T[g.id]=g.treat})}
+function stop(){timers.forEach(clearTimeout);timers=[];shown=null}
+function go(i){stop();step=i;if(i!==2)reset();draw(i===1)}
+function play(){                                                          // the run again, in its real order, in about 6 s
+  stop(); if(still)return draw(); const t=M.attacks.map(g=>g.t??0),a=Math.min(...t),z=Math.max(...t);
+  shown=new Set();sel=null;born={};$("#site").innerHTML="";draw();
+  M.attacks.forEach((g,i)=>timers.push(setTimeout(()=>{shown.add(g.id);if(shown.size===M.attacks.length)shown=null;draw(new Set([who(g)]))},400+5400*(t[i]-a)/(z-a||1))));
+}
+$("#again").onclick=play;
+document.addEventListener("click",e=>{const b=e.target.closest(".gap");if(b){sel=+b.dataset.id===sel?null:+b.dataset.id;draw();document.getElementById("g"+b.dataset.id)?.focus({preventScroll:true})}else if(sel!=null&&e.target.closest("#site")){sel=null;draw()}});
+$("nav").innerHTML=STEPS.map(s=>`<button>${s}</button>`).join("");document.querySelectorAll("nav button").forEach((b,i)=>b.onclick=()=>go(i));
+const FILE=(new URLSearchParams(location.search).get("m")||"batten-live").replace(/[^\w-]/g,"")+".graph.json";let raw;
+async function read(){const t=await(await fetch(FILE,{cache:"no-store"})).text();if(t===raw)return;const d=JSON.parse(t);raw=t;d.claims??=[];d.attacks.forEach(g=>g.at??=[]);return d}
+async function watch(){                                                   // while the agents work: read every second, draw only a change
+  await new Promise(r=>setTimeout(r,1000));
+  try{const d=await read();if(d){const key=id=>{const g=M.attacks.find(x=>x.id===id);return g&&who(g)},old=new Set(M.attacks.map(who)),picked=key(sel),f=document.activeElement?.id,focused=key(+f?.slice(1));
+    M=d;reset();const id=k=>k&&M.attacks.find(g=>who(g)===k)?.id;sel=id(picked)??null;draw(step?new Set(M.attacks.map(who).filter(k=>!old.has(k))):false);
+    if(f)document.getElementById(focused?"g"+id(focused):f)?.focus({preventScroll:true})}}catch{}   // half-written file: try again
+  if(running())watch();
+}
+read().then(d=>{M=d;$("#matter").textContent=M.title??"";go(running()?1:0);if(running())watch()});
+</script></body></html>

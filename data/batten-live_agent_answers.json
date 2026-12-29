@@ -1,0 +1,110 @@
+{
+ "C": [
+  {
+   "gap": "Mr. Meadows said Mr. Batten did not prevent Food City from offering a USCAN modification.",
+   "quote": "Is it your testimony that Mr. Batten prevented Food City from offering him a modification to the Uscan position that would address his stated stability concerns? A No.",
+   "at": "37-deposition-meadows.txt:5882"
+  },
+  {
+   "gap": "Mr. Richards could not think of how the USCAN position would address stability.",
+   "quote": "Sitting here today, can you think of any ways that the USCAN position would have accommodated Mr. Batten's stability issues? A No.",
+   "at": "34-deposition-richards.txt:3474"
+  },
+  {
+   "gap": "Mr. Meadows said allowing the service dog would not burden Food City.",
+   "quote": "Did you think it would constitute any type of burden on Food City? A No, sir.",
+   "at": "37-deposition-meadows.txt:2649"
+  },
+  {
+   "gap": "Mr. Richards said Mr. Batten worked a week with the dog without incident.",
+   "quote": "Mr. Batten had already worked for a week with the service animal without incident; is that right? A Yes.",
+   "at": "34-deposition-richards.txt:3341"
+  },
+  {
+   "gap": "Mr. Ellison said he never offered Mr. Batten a stool or chair.",
+   "quote": "You never offered, hey, we can give you a stool, we can give you a chair? A No, sir.",
+   "at": "35-deposition-ellison.txt:1479"
+  }
+ ],
+ "B": [
+  {
+   "gap": "Mr. Meadows said Mr. Batten did not prevent offering a modified USCAN position.",
+   "quote": "Q Is it your testimony that Mr. Batten prevented Food City from offering him a modification to the Uscan position that would address his stated stability concerns? A No.",
+   "at": "37-deposition-meadows.txt:5882"
+  },
+  {
+   "gap": "Mr. Ellison said Food City never offered Mr. Batten a stool or chair.",
+   "quote": "Q Okay. You never offered, hey, we can give you a stool, we can give you a chair? A No, sir.",
+   "at": "35-deposition-ellison.txt:1479"
+  },
+  {
+   "gap": "Mr. Ellison said Mr. Batten declined USCAN because he could not stand for long periods.",
+   "quote": "He immediately stated that he could not do that because he could not stand for prolonged periods of time.",
+   "at": "35-deposition-ellison.txt:1450"
+  },
+  {
+   "gap": "Ms. Lyon said Food City had no communication with Mr. Batten after placing him on leave.",
+   "quote": "Nothing had been resolved because there had been no further communications with him from the time he was placed on leave.",
+   "at": "36-deposition-lyon.txt:2205"
+  },
+  {
+   "gap": "Ms. Lyon said further discussion should have happened and the exchange should have continued.",
+   "quote": "I think that further discussion should have been had, but I don't think that opportunity happened either. I think the exchange should have continued, but I don't think Mr. Batten wanted to continue the exchange.",
+   "at": "36-deposition-lyon.txt:2634"
+  }
+ ],
+ "D": [
+  {
+   "gap": "Mr. Ellison said Mr. Batten never requested the leave; Food City placed him on it.",
+   "quote": "Q And, again, that's the leave that Mr. Batten never requested, Food City just placed him on; is that right? A That is correct. Q And so he was terminated for failing to return from that leave? A That is correct.",
+   "at": "35-deposition-ellison.txt:2092"
+  },
+  {
+   "gap": "Mr. Richards wrote that Mr. Batten refused the leave papers and wanted to work with his dog.",
+   "quote": "Matt stated that he was not going to submit the FMLA documents nor was he going to submit the personal LOA documents. Matt told me he wanted to come to work with his service animal",
+   "at": "34-deposition-richards.txt:8246"
+  },
+  {
+   "gap": "Ms. Lyon knew Mr. Batten had not requested leave but did not know he only wanted to work.",
+   "quote": "Q Were you aware that Mr. Batten had not requested a personal leave of absence? A Yes. Q Were you aware that he had asked to simply be allowed to work with his service dog? A No.",
+   "at": "36-deposition-lyon.txt:2152"
+  },
+  {
+   "gap": "Mr. Richards said a personal leave is something the employee has to request.",
+   "quote": "Q Okay. In your experience, is a personal leave of absence something that human resources simply imposes on an employee? A No. Q Okay. It's something the employee has to request? A Yes.",
+   "at": "34-deposition-richards.txt:3877"
+  },
+  {
+   "gap": "Mr. Ellison said Mr. Lyon advised having Mr. Batten terminated in the system after the leaves.",
+   "quote": "Once those leaves are, you know, exhausted and someone does not return to work they are, you know, terminated. And so, Mr. Lyon advised me to get with Gary Richards and go ahead and have him terminated in the system.",
+   "at": "35-deposition-ellison.txt:1962"
+  }
+ ],
+ "A": [
+  {
+   "gap": "Mr. Meadows denied that the dog was only a preference rather than a need.",
+   "quote": "Q Okay. So you believed that he -~ it was a preference for him to have the service dog, not necessarily a need. Is that what you're A No.",
+   "at": "37-deposition-meadows.txt:5726"
+  },
+  {
+   "gap": "Mr. Meadows said an employee who is a fall risk would benefit from accommodation.",
+   "quote": "but they've got a disability that makes them fall down and renders them a fall risk to some level, clearly that's somebody who is —- who would benefit from an accommodation, yes? A Would benefit from a accommodation.",
+   "at": "37-deposition-meadows.txt:3183"
+  },
+  {
+   "gap": "Mr. Batten testified his fuel clerk duties put him at greater risk of falling.",
+   "quote": "Did any of your job duties at Food City in your opinion put you at greater risk of falling A Yes.",
+   "at": "33-deposition-batten.txt:4956"
+  },
+  {
+   "gap": "Mr. Ellison recorded Mr. Batten saying he fell about five times.",
+   "quote": "He also stated that he has fallen about five times and the dog helps him steady on his feet.\" Is that what you wrote? A Yes, sir.",
+   "at": "35-deposition-ellison.txt:1179"
+  },
+  {
+   "gap": "Mr. Richards had no reason to contradict that Mr. Batten reported issues doing his job.",
+   "quote": "If Mr. Batten says that he did tell you and Mr. Ellison that he had issues doing his job, do you have any reason to contradict that? A No.",
+   "at": "34-deposition-richards.txt:3100"
+  }
+ ]
+}
