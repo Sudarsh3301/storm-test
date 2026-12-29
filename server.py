@@ -52,5 +52,5 @@ class H(http.server.SimpleHTTPRequestHandler):
         b = json.dumps(out).encode(); self.send_response(200); self.send_header("Content-Type", "application/json"); self.send_header("Content-Length", str(len(b))); self.end_headers(); self.wfile.write(b)
 
 
-print("http://127.0.0.1:8717/?m=" + pathlib.Path(sys.argv[1]).stem, flush=True)
+print("http://127.0.0.1:8717/try.html?m=" + pathlib.Path(sys.argv[1]).stem, flush=True)
 http.server.ThreadingHTTPServer(("127.0.0.1", 8717), functools.partial(H, directory=str(graph.HERE / "web"))).serve_forever()

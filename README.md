@@ -44,7 +44,7 @@ cd storm-test
 python -m http.server 8717 --directory web
 ```
 
-Open http://localhost:8717 and select **Show the attacks**. This version uses saved answers.
+Open http://localhost:8717 and select **Watch the run** (1 minute) or **Try it yourself**. This version uses saved answers.
 
 For the live check, put a [TypeSafe](https://typesafe.ai) key in a file named `.env`, as `TYPESAFE_API_KEY=...`, and start this server instead:
 

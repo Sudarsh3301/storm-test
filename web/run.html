@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>The run · Storm Test</title>
+<style>
+#stage{background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow-x:auto}#stage svg{display:block;width:100%;min-width:720px}
+text{font-family:var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round}.se{font-family:var(--serif)}.mu{fill:var(--muted)}
+.bar{display:flex;gap:10px;align-items:center;margin:14px 0 8px;flex-wrap:wrap}.bar input{flex:1;min-width:160px;accent-color:var(--ink)}#ch{display:flex;gap:8px;flex-wrap:wrap}#ch .btn{font-size:14px;padding:7px 12px}#ch [aria-current=true]{border-color:var(--ink)}
+.quote{font:400 19px/1.4 var(--serif);color:var(--ink)}.quote small{display:block;font:600 13px/1.4 var(--sans);color:var(--muted);margin-bottom:6px}.quote b{display:block;font:500 46px/1.15 var(--serif);color:var(--c);margin-top:8px}.quote em{display:block;font:600 16px/1.4 var(--sans);color:var(--c);margin-top:10px}.quote p{margin:0 0 8px}
+.box{height:100%;border:1.5px solid var(--c,var(--rule));border-radius:8px;background:var(--bg);padding:16px 18px}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="./">Storm Test</a><span class="tag">Recorded run · Batten v. Food City</span><nav><a class="btn" href="./">Summary</a><a class="btn" href="try.html">Try it yourself</a></nav></header>
+<main><div id="stage"></div><div class="bar"><button class="btn primary" id="play">Pause</button><input type="range" id="seek" min="0" max="62" step="0.05" value="0" aria-label="Time in the run"><span id="clock"></span></div><div id="ch"></div></main></div>
+<script>
+const NS="http://www.w3.org/2000/svg",END=62,css=getComputedStyle(document.documentElement);
+// short names for the picture; the full text is in "Try it yourself"
+const FACT={1:"He could not stand for long",2:"He told them about 5 falls",3:"No contact after the leave began",4:"He did not block another offer",5:"The talks should have continued",6:"No idea how another job helps",7:"He did not ask for the leave",8:"A week with the dog, no incident",9:"The dog was no burden",10:"The store forced the leave",11:"HR advised to terminate him"},
+ PIL={A:["He did not need","an accommodation"],B:["The store did","talk with him"],C:["He could not demand","this accommodation"],D:["There was no","retaliation"]};
+const CH=[[0,"The brief is finished","The store asks the court to end the case without a trial. Its brief stands on 4 arguments."],[9,"4 agents attack","1 agent for each argument, all at the same time. Each one works as the lawyer for the other side."],[24,"The answer that is not in the brief","The store’s vice president decided about the dog. The store’s lawyers left out what he said."],[35,"A weak reply does not pass","The lawyer can answer an attack. The argument gets stronger only if the reply gives a reason."],[52,"What the other side really filed","We compared the 11 facts with the papers that were filed later. Storm Test never saw them."]];
+const Y={},PY={A:208,B:318,C:428,D:520},X={f:606,p:742,c:1010},CY=[318,520];
+const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>{x=clamp(x);return x*x*(3-2*x)},on=(t,a,b=.6)=>ease((t-a)/b),win=(t,a,b)=>on(t,a)*(1-on(t,b-.5,.5));
+const el=(n,a={},p,txt)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p?.append(e);return e},set=(e,a)=>{for(const k in a)e.setAttribute(k,a[k])};
+fetch("batten-live.graph.json").then(r=>r.json()).then(M=>{
+ const A=M.attacks,hit=(g,p)=>g.hits[p].defeats+g.hits[p].weakens/2,svg=el("svg",{viewBox:"0 0 1160 590",role:"img","aria-label":"Recorded run of Storm Test. The same facts are on the Summary page."},document.querySelector("#stage")),LAST=68.4,FIRST=32.9;
+ A.forEach((g,i)=>Y[g.id]=190+i*34.5);
+ const wave=[...new Set(A.map(g=>g.t))].sort((a,b)=>a-b),land=g=>12+(g.t-FIRST)/(LAST-FIRST)*8+A.filter(h=>h.t===g.t).indexOf(g)*.35;
+ const no=el("text",{x:40,y:42,"font-size":13,"font-weight":600,class:"mu"},svg),ti=el("text",{x:40,y:80,"font-size":36,class:"se","font-weight":500},svg),su=el("text",{x:40,y:110,"font-size":17,class:"mu"},svg),bg=el("text",{x:1120,y:84,"font-size":52,class:"se","text-anchor":"end","font-weight":500},svg),bs=el("text",{x:1120,y:110,"font-size":14,class:"mu","text-anchor":"end"},svg);
+ const curve=(x1,y1,x2,y2)=>`M${x1} ${y1}C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
+ const top=Object.keys(PY).map(p=>{const i=p==="D"?1:0;return{p,e:el("path",{d:curve(X.p+30,PY[p],X.c-24,CY[i]),fill:"none","stroke-width":2,pathLength:1,"stroke-dasharray":1},svg)}});
+ const edges=A.flatMap(g=>g.at.map(p=>({g,p,e:el("path",{d:curve(X.f+9,Y[g.id],X.p-30,PY[p]),fill:"none","stroke-width":1+3*hit(g,p),pathLength:1,"stroke-dasharray":1},svg)})));
+ const facts=A.map(g=>{const G=el("g",{},svg);return{g,G,s:el("rect",{x:X.f-8,y:Y[g.id]-8,width:16,height:16,rx:3,"stroke-width":2},G),h:el("rect",{x:X.f-8,y:Y[g.id],width:16,height:8,rx:2},G),l:el("text",{x:X.f-18,y:Y[g.id]+5,"text-anchor":"end","font-size":14.5},G,FACT[g.id])}});
+ const C=2*Math.PI*25,pil=Object.keys(PY).map(p=>{const G=el("g",{},svg),y=PY[p];el("circle",{cx:X.p,cy:y,r:25,fill:"var(--card)",stroke:"var(--rule)","stroke-width":7},G);const r=el("circle",{cx:X.p,cy:y,r:25,fill:"none","stroke-width":7,"stroke-dasharray":C,transform:`rotate(-90 ${X.p} ${y})`},G),n=el("text",{x:X.p,y:y+6,"text-anchor":"middle","font-size":17,"font-weight":700},G);PIL[p].forEach((l,i)=>el("text",{x:X.p+40,y:y-14-(1-i)*18-4,"font-size":14.5,"font-weight":600},G,l));const f=el("text",{x:X.p+40,y:y+24,"font-size":13.5,"font-weight":700,fill:"var(--broken)",style:"fill:var(--broken)"},G,"Falls first");return{p,G,r,n,f}});
+ const cl=[["The store did not","fail him"],["The store did not","retaliate"]].map((L,i)=>{const G=el("g",{},svg),c=el("circle",{cx:X.c,cy:CY[i],r:19,"stroke-width":3},G);L.forEach((l,j)=>el("text",{x:X.c+30,y:CY[i]-3+j*18,"font-size":14.5,"font-weight":600},G,l));return{G,c,need:i?["D"]:["A","B","C"]}});
+ const fo=el("foreignObject",{x:40,y:176,width:300,height:372},svg),card=document.createElement("div");card.style.height="100%";fo.append(card);let html="";
+ const box=(c,h)=>`<div class="box quote" style="--c:var(--${c})">${h}</div>`;
+ const reply=(c,who,q,e)=>box(c,`<small>The fact</small><p>He told the store that he had fallen “about five times”.</p><small style="margin-top:18px">${who}</small><p>“${q}”</p><em>${e}</em>`);
+ function cardAt(t){
+  if(t<9)return box("rule",`<small>The problem</small><p>The brief is written. The record has <span style="color:var(--ink);font-weight:600">2,364 passages</span>.</p><p>The other side is about to read all of it.</p>`);
+  if(t<24){const done=wave.filter(w=>12+(w-FIRST)/(LAST-FIRST)*8<=t).length;return box("rule",`<small>The agents</small>`+M.pillars.map(p=>{const a=M.run.agents[p.id],d=12+(a.seconds-FIRST)/(LAST-FIRST)*8<=t;return`<p style="font:500 15px/1.45 var(--sans);margin:12px 0 0"><b style="display:inline;font:700 15px var(--sans);color:var(--${d?"broken":"muted"})">Agent ${p.id}</b><br>${d?`finished in ${Math.round(a.seconds)} s`:"is reading…"}</p>`}).join("")+(t>20.5?`<p style="font:500 14px/1.45 var(--sans);color:var(--muted);margin-top:16px">Code checked every quote. The ones that were not exact were dropped.</p>`:""))}
+  if(t<35)return box("broken",`<small>Donnie Meadows, vice president, page 45 of his testimony</small><p>Did you think it would constitute any type of burden on Food City?</p>${t>26.5?"<b>“No, sir.”</b>":""}${t>29.5?"<em>Not in the brief. The store admitted it later.</em>":""}`);
+  if(t<40)return reply("weak","Reply 1","It is beside the point.",t>37?"No reason given. The attack stays open.":"Checking…");
+  if(t<45.5)return reply("broken","Reply 2. The store’s lawyers really filed this:","… never reported any falls …",t>42?"Conflicts with the record.":"Checking…");
+  if(t<52)return reply("hold","Reply 3","… shows a stability need, not that the dog was the only effective way to meet it.",t>47?"Gives a reason. The argument gets stronger.":"Checking…");
+  return box("broken",`<small>The papers filed later</small><p><span style="color:var(--broken)">■</span> The other side used it: 7</p><p><span style="color:var(--broken)">◪</span> Used in part: 4</p><p>☐ Not used: 0</p>${t>56?'<em style="color:var(--muted);font-weight:500">The store won this case. Storm Test does not predict the winner. It shows you what is coming, while you can still answer it.</em>':""}`);
+ }
+ function strength(p,t,fixed){let s=0;for(const g of A)if(g.at.includes(p)&&!fixed(g))s=Math.max(s,hit(g,p)*on(t,land(g)+.5,.6));return 1-s}
+ function draw(t){
+  const k=CH.findLastIndex(c=>t>=c[0]),fade=on(t,CH[k][0],.5);no.textContent=`${k+1} of 5`;ti.textContent=CH[k][1];su.textContent=CH[k][2];[ti,su].forEach(e=>e.setAttribute("opacity",fade));
+  const n=A.filter(g=>t>=land(g)).length,sec=Math.round(Math.min(69,69*clamp((t-9)/11.8)));
+  [bg.textContent,bs.textContent]=[["4","arguments"],[String(n),`facts left out · ${sec} seconds of real time`],["Page 45","of 1 of 21 files"],["57 of 57","test replies judged correctly"],["7 of 11","used, and part of the other 4"]][k];bg.style.fill=k===1||k===4?"var(--broken)":"var(--ink)";
+  const fix=on(t,47,.6),fix2=on(t,49.5,.6),back=t>=52,closed=g=>!back&&(g.id===2&&t>=47||g.id===1&&t>=49.5),spot=k===2?9:k===3?(t>=49.5?1:2):0,sp=k===2?["C"]:k===3?["A"]:null,dim=x=>x?1:.16;
+  top.forEach(({p,e},i)=>set(e,{"stroke-dashoffset":1-on(t,3+i*.4,1),stroke:"var(--idle)",opacity:spot?dim(sp.includes(p)):.8}));
+  edges.forEach(({g,p,e})=>set(e,{"stroke-dashoffset":1-on(t,land(g),.6),stroke:closed(g)?"var(--hold)":"var(--broken)",opacity:t<land(g)?0:spot?dim(g.id===spot||k===3&&g.id<3):.75}));
+  facts.forEach(({g,G,s,h,l})=>{const used=M.reveal.gaps[g.id].g==="open",r=on(t,53+g.id*.18,.3),c=closed(g)?"var(--hold)":"var(--broken)";G.setAttribute("opacity",on(t,land(g)-.5,.5)*(spot?dim(g.id===spot||k===3&&g.id<3):1));set(s,{fill:back&&r>.5&&!used?"var(--card)":c,stroke:c});set(h,{fill:c,opacity:back&&r>.5&&!used?1:0});l.style.fontWeight=back&&r>.5&&used||g.id===spot?700:400});
+  const V={};pil.forEach(({p,G,r,n,f})=>{const v=strength(p,t,g=>false),w=strength(p,t,g=>g.id===2),z=strength(p,t,g=>g.id<3),s=V[p]=back?v:v+(w-v)*fix+(z-w)*fix2,o=on(t,1.2+Object.keys(PY).indexOf(p)*.5),low=s<.45;set(r,{"stroke-dashoffset":C*(1-s*o),stroke:s>.99?"var(--hold)":low?"var(--broken)":"var(--weak)"});n.textContent=Math.round(100*s*o);G.setAttribute("opacity",o*(spot?dim(sp.includes(p)):1));f.setAttribute("opacity",p==="A"&&t>21&&(t<47||back)?1:0)});
+  cl.forEach(({G,c,need},i)=>{const ok=Math.max(...need.map(p=>V[p]))>.99;G.setAttribute("opacity",on(t,4)*(spot?dim(sp.some(p=>need.includes(p))):1));set(c,{fill:ok?"var(--hold)":"var(--card)",stroke:ok?"var(--hold)":"var(--broken)"})});
+  const H=cardAt(t);if(H!==html)card.innerHTML=html=H;
+  $("#seek").value=t;$("#clock").textContent=`${Math.floor(t)} s / ${END} s`;document.querySelectorAll("#ch .btn").forEach((b,i)=>b.setAttribute("aria-current",i===k));
+ }
+ const $=s=>document.querySelector(s);let t=+new URLSearchParams(location.search).get("t")||0,go=!matchMedia("(prefers-reduced-motion:reduce)").matches&&!location.search.includes("t="),last=0;
+ CH.forEach((c,i)=>{const b=document.createElement("button");b.className="btn";b.textContent=`${i+1}. ${c[1]}`;b.onclick=()=>{t=c[0]+.01;draw(t)};$("#ch").append(b)});
+ const label=()=>$("#play").textContent=go?"Pause":t>=END?"Play again":"Play";$("#play").onclick=()=>{if(t>=END)t=0;go=!go;label()};$("#seek").oninput=e=>{t=+e.target.value;go=false;label();draw(t)};
+ window.seek=x=>{go=false;t=x;draw(x)};label();draw(t);requestAnimationFrame(function f(n){if(go){t=Math.min(END,t+Math.min(.1,(n-last)/1000));draw(t);if(t>=END){go=false;label()}}last=n;requestAnimationFrame(f)});
+}).catch(()=>document.querySelector("#stage").textContent="The run could not load. Open this page from a web server: python -m http.server 8717 --directory web");
+</script></body></html>

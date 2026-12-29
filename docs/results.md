@@ -76,6 +76,7 @@ It is 100 minus the hit of the hardest open attack. Jev says for each gap if it 
 The order depends on which attacks are found. It shows where the hardest known attack is. It is not a chance to win: the judge relied on B and D.
 
 ## What we tried and left out
+- **Can the small model see that 1 fact is missing?** We deleted 1 fact at a time from 2 filed statements of facts, and showed the model the testimony that the fact cites (86 facts). It saw 74 of 86 facts when they were there, but only 42 of 86 when they were gone. Shared words saw 46 and 56. Many facts are repeated elsewhere in the same paper, so a deleted fact is often still there. It is not a strong result, so we make no claim from it.
 - **2 language-inference models (NLI):** 42% and 46% on the test in part 2. They judge "same or opposite", not "important".
 - **A small open model, Instinct-Reranker 0.8B:** it ranks cited passages above others 60% of the time, against 77% for Jev. A trained layer on its inner state gets 73%.
 
