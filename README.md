@@ -24,6 +24,20 @@ The store's reply brief also says that the employee "never reported any falls". 
 
 *Batten v. K-VA-T Food Stores*, N.D. Ga., No. 4:22-cv-00179. One case so far. A separate AI model compared the facts, without knowing where they came from. [How it was tested](docs/results.md)
 
+## How is this different from Irys Courtroom?
+
+| [Irys Courtroom](https://www.irys.ai/compare/irys-vs-harvey) | Storm Test |
+| --- | --- |
+| "How will I answer in the hearing?" | "What does my brief not say?" |
+| You practise with a judge, the opposing lawyer and witnesses. | You get the left-out facts, with the exact words and the page. |
+| It prepares the person who speaks. | It checks the paper, before you file it. |
+
+Storm Test finds the question. Courtroom is where you can practise the answer.
+
+## Why it works 1 fact at a time
+
+In a [2026 study of medical notes](https://arxiv.org/abs/2608.31016), AI judges found added or changed content well, but left-out content was close to chance. What helped was to list the facts first, and then check each one. Storm Test works in that order.
+
 ## What you get
 
 - **The strength of each argument.** From 0 to 100, with the attacks that lower it. The weakest argument is marked "Falls first".

@@ -1,17 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Storm Test</title><meta name="description" content="4 AI agents read the case record and found 11 facts that a brief left out. The other side used 7 of them.">
-<style>
-.kicker{font-weight:600;font-size:14px;color:var(--muted);margin:30px 0 10px}h1{font:500 clamp(32px,4.6vw,52px)/1.1 var(--serif);letter-spacing:-.012em;margin:0 0 14px;max-width:980px;text-wrap:balance}
-.lede{font-size:19px;color:var(--muted);margin:0 0 28px;max-width:780px}.score{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
-.sq{display:flex;gap:8px;flex-wrap:wrap}.sq i{width:44px;height:44px;border-radius:7px;background:var(--broken)}.sq i.half{background:linear-gradient(to top,var(--broken) 50%,transparent 50%);border:2px solid var(--broken)}
-.big{font:500 64px/1 var(--serif);color:var(--broken)}.big small{display:block;font:500 15px/1.4 var(--sans);color:var(--muted);margin-top:6px}.key{font-size:14px;color:var(--muted);margin:10px 0 0}
-.cta{margin:24px 0 0;display:flex;gap:10px;flex-wrap:wrap}.panel,.card{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:20px 22px}.panel{margin:36px 0 0}h2{font:500 24px/1.25 var(--serif);margin:0 0 12px;text-wrap:balance}
-.row{display:grid;grid-template-columns:250px 1fr auto;gap:14px;align-items:center;padding:6px 0}.row .sq{gap:4px}.row .sq i{width:20px;height:20px;border-radius:4px;background:var(--hold)}.row b{font:500 22px var(--serif)}.panel p,.card p{color:var(--muted);font-size:15px;margin:12px 0 0}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0 0}.q{font:400 18px/1.45 var(--serif);border-left:3px solid var(--broken);padding-left:12px;margin:10px 0}.q b{display:block;font:500 34px/1.2 var(--serif);color:var(--broken)}.q small{display:block;font:600 13px var(--sans);color:var(--muted)}
-.foot{font-size:14px;color:var(--muted);margin:30px 0;padding-top:18px;border-top:1px solid var(--rule);max-width:none}
-@media(max-width:860px){.cards{grid-template-columns:1fr}.sq i{width:30px;height:30px}.row{grid-template-columns:1fr auto}.row .sq{grid-column:1/-1;grid-row:2}.row .sq i{width:15px;height:15px}}
-</style></head><body><div class="wrap">
-<header><a class="brand" href="./">Storm Test</a><nav><a class="btn primary" href="run.html">Watch the run</a><a class="btn" href="try.html">Try it yourself</a></nav></header>
+</head><body><div class="wrap">
+<header><a class="brand" href="./">Storm Test</a><nav><a class="btn primary" href="run.html">Watch the run</a><a class="btn" href="try.html">Try it yourself</a><a class="btn" href="method.html">Method</a></nav></header>
 <main>
 <p class="kicker">Batten v. Food City · a real federal employment case</p>
 <h1>4 AI agents found 11 facts that a store’s brief left out. The other side used 7 of them.</h1>
@@ -26,5 +16,7 @@
 <section class="panel"><h2>A weak reply does not pass</h2>
 <div class="row"><span>Gives no reason</span><div class="sq" data-n="17"></div><b>17 of 17 stopped</b></div><div class="row"><span>Says something false</span><div class="sq" data-n="17"></div><b>17 of 17 caught</b></div><div class="row"><span>Only repeats the fact</span><div class="sq" data-n="6"></div><b>6 of 6 stopped</b></div><div class="row"><span>Gives a real reason</span><div class="sq" data-n="17"></div><b>17 of 17 accepted</b></div>
 <p>You write a reply, and the argument gets stronger only if the reply gives a reason. Tested on 57 replies that a separate AI wrote.</p></section>
+<section class="panel"><h2>How is this different from Irys Courtroom?</h2><div class="vs"><div><h3>Courtroom, by Irys</h3><p class="say">“How will I answer in the hearing?”</p><ul><li>You practise with a judge, the opposing lawyer and witnesses.</li><li>It prepares the person who speaks.</li></ul></div><div class="on"><h3>Storm Test</h3><p class="say">“What does my brief not say?”</p><ul><li>You get the left-out facts, with the exact words and the page.</li><li>It checks the paper, before you file it.</li></ul></div></div><p class="take">Storm Test finds the question. Courtroom is where you can practise the answer.</p></section>
+<section class="panel"><h2>AI checks what is there. It misses what is not.</h2><p style="margin:0">In a 2026 study of medical notes, AI judges found added or changed content well (0.79 to 0.94), but left-out content was close to chance (0.50 to 0.63, where 0.50 is chance). What helped was to list the facts first, and then check each one. Storm Test works in that order. <a href="method.html">See the method and the research</a></p></section>
 <p class="foot">Proof of concept, 1 case. The store won it, because the employee would accept only the dog. Storm Test does not predict the winner. For 3 of the 11 facts, the small model was not sure if the brief says a part of them. <a href="https://github.com/Sudarsh3301/storm-test/blob/main/docs/results.md">How it was tested</a> · <a href="https://github.com/Sudarsh3301/storm-test">Code</a></p>
 </main></div><script>document.querySelectorAll("[data-n]").forEach(e=>e.innerHTML="<i></i>".repeat(e.dataset.n))</script></body></html>

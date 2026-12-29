@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>Method · Storm Test</title></head><body><div class="wrap">
+<header><a class="brand" href="./">Storm Test</a><nav><a class="btn primary" href="run.html">Watch the run</a><a class="btn" href="try.html">Try it yourself</a><a class="btn" href="./">Summary</a></nav></header>
+<main><p class="kicker">Method and research</p><h1>We hid the other side’s answer, then compared.</h1>
+<p class="lede">The test of the 11 facts uses papers that lawyers really filed in 1 federal case. We did not write any of that data.</p>
+<section class="panel"><h2>How we tested it</h2><ol class="steps">
+<li><b>Lock the future away.</b> Storm Test gets the brief and 21 files from the day it was filed. Everything filed later stays hidden: the other side’s answer, and the court’s decision.</li>
+<li><b>Scan.</b> A small decision model, Jev, checks all 2,364 passages against the brief.</li>
+<li><b>Attack.</b> 4 agents read the most important 15%. Each one attacks 1 argument, as the lawyer for the other side.</li>
+<li><b>Prove.</b> Plain code looks for each quote in the file. A quote that is not exact is dropped. The rest go on an Irys blackboard as open questions.</li>
+<li><b>Open the envelope.</b> A separate AI compares the facts with the papers filed later. It gets 2 lists mixed together, and nobody tells it which is which.</li></ol></section>
+<section class="panel"><h2>The research behind the design</h2><table><tr><th>What we learned</th><th>What we built</th></tr>
+<tr><td><a href="https://arxiv.org/abs/2608.31016">Fox and others, 2026</a>: AI judges miss left-out content. To list the facts first, and then check each one, works better.</td><td>We take 1 fact at a time, and ask how the brief deals with it.</td></tr>
+<tr><td><a href="https://proceedings.mlr.press/v356/vincent26a.html">InsufficiencyBench, 2026</a>: 10 leading models look for missing facts in legal questions. The best score is 0.46.</td><td>The page says “Not sure: please read” when the model is not sure.</td></tr>
+<tr><td><a href="https://github.com/dl1683/irys-stateful-swarms">Irys stateful swarms</a>: agents share 1 blackboard, not a long chat.</td><td>Each attack is an open question. It stays open until a reply gives a reason.</td></tr>
+<tr><td><a href="https://killing-cases.vercel.app">Killing Cases</a>, my earlier project: a brief is a graph of arguments.</td><td>An attack on 1 fact shows which argument it weakens.</td></tr></table></section>
+<section class="panel"><h2>What we tested and left out</h2><table><tr><th>Idea</th><th>Of 48 facts the other side cited, how many are in the 15% that the agents read?</th></tr>
+<tr><td>Chance</td><td>23%</td></tr><tr><td>Shared words, no model</td><td>40%</td></tr><tr><td>2 language-inference models</td><td>42% and 46%</td></tr><tr><td><b>Jev, the one we use</b></td><td><b>65%</b></td></tr></table>
+<p>We also tried a small open model with a trained layer on top. It put the cited passages first 73% of the time, against 77% for Jev.</p></section>
+<p class="foot">Proof of concept, 1 case. We chose Jev’s question on this same case. A simple prompt to a large model also finds many of the facts: 6 of its 10 were used. Storm Test adds the proof, the link to each argument, and the check of your reply. Courtroom is described from <a href="https://www.irys.ai/compare/irys-vs-harvey">irys.ai</a>, read on 29 December 2026. <a href="https://github.com/Sudarsh3301/storm-test/blob/main/docs/results.md">All results</a></p>
+</main></div></body></html>
